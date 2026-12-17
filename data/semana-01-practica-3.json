@@ -1,0 +1,176 @@
+{
+  "id": "semana-01-practica-3",
+  "title": "Semana 1 · Práctica 3",
+  "subjects": [
+    {
+      "id": "matematicas",
+      "name": "Matemáticas",
+      "short": "Mates",
+      "emoji": "🧮",
+      "medal": "Explorador de Mates",
+      "desc": "Unidades de tiempo y clasificación de triángulos."
+    },
+    {
+      "id": "lengua",
+      "name": "Lengua Castellana",
+      "short": "Lengua",
+      "emoji": "📚",
+      "medal": "Maestro de Palabras",
+      "desc": "Palabras llanas y antónimos (Santillana)."
+    },
+    {
+      "id": "naturales",
+      "name": "Ciencias Naturales",
+      "short": "Naturales",
+      "emoji": "🌿",
+      "medal": "Científico Curioso",
+      "desc": "Aparato digestivo y tipos de mezclas."
+    },
+    {
+      "id": "sociales",
+      "name": "Ciencias Sociales",
+      "short": "Sociales",
+      "emoji": "🗺️",
+      "medal": "Viajero de CyL",
+      "desc": "Patrimonio de Castilla y León y orientación."
+    },
+    {
+      "id": "ingles",
+      "name": "Inglés",
+      "short": "Inglés",
+      "emoji": "🇬🇧",
+      "medal": "English Explorer",
+      "desc": "Animals, habitats and Present Continuous."
+    }
+  ],
+  "breaks": [
+    { "emoji": "🐸", "text": "Da 5 saltitos de rana suaves en el mismo sitio." },
+    { "emoji": "🤸", "text": "Estira los brazos hacia arriba, luego a la izquierda y luego a la derecha." },
+    { "emoji": "🦩", "text": "Mantén el equilibrio sobre un pie 10 segundos… ¡y cambia al otro!" },
+    { "emoji": "👏", "text": "Choca tus manos 10 veces siguiendo el ritmo: lento, rápido, lento, rápido." }
+  ],
+  "questions": [
+    {
+      "id": "s1p3_m1",
+      "subject": "matematicas",
+      "topic": "Unidades de tiempo",
+      "emoji": "⏱️",
+      "q": "¿Cuántos minutos hay en 2 horas y cuarto?",
+      "visual": "<span>1 hora = 60 min · un cuarto de hora = 15 min</span>",
+      "options": ["120 minutos", "130 minutos", "135 minutos", "145 minutos"],
+      "answer": 2,
+      "hint": "2 horas son 120 minutos; súmale 15 minutos del cuarto de hora.",
+      "explanation": "60 + 60 + 15 = 135 minutos."
+    },
+    {
+      "id": "s1p3_m2",
+      "subject": "matematicas",
+      "topic": "Triángulos",
+      "emoji": "🔺",
+      "q": "¿Cómo se llama el triángulo que tiene sus 3 lados exactamente iguales?",
+      "visual": "<span>🔺 3 lados iguales</span>",
+      "options": ["Escaleno", "Equilátero", "Isósceles", "Rectángulo"],
+      "answer": 1,
+      "hint": "«Equi-» significa igual y «-látero» significa lado.",
+      "explanation": "El triángulo equilátero tiene sus tres lados iguales."
+    },
+    {
+      "id": "s1p3_l1",
+      "subject": "lengua",
+      "topic": "Palabras llanas",
+      "emoji": "✏️",
+      "q": "¿Cuál de estas palabras es LLANA y lleva tilde porque NO termina en n, s ni vocal?",
+      "visual": "<span>Llanas: sílaba tónica en la penúltima sílaba</span>",
+      "options": ["casa", "lápiz", "reloj", "canción"],
+      "answer": 1,
+      "hint": "Fíjate en la que termina en z.",
+      "explanation": "LÁ-piz es llana y acaba en z (no es n, s ni vocal), por eso lleva tilde."
+    },
+    {
+      "id": "s1p3_l2",
+      "subject": "lengua",
+      "topic": "Antónimos",
+      "emoji": "🔄",
+      "q": "¿Cuál es el antónimo (significado contrario) de «generoso»?",
+      "visual": "<span>generoso ↔ ?</span>",
+      "options": ["amable", "egoísta", "valiente", "alegre"],
+      "answer": 1,
+      "hint": "Una persona generosa comparte; ¿cómo es quien no quiere compartir?",
+      "explanation": "«Egoísta» significa lo contrario de «generoso»."
+    },
+    {
+      "id": "s1p3_n1",
+      "subject": "naturales",
+      "topic": "Aparato digestivo",
+      "emoji": "🍎",
+      "q": "¿Dónde comienza la digestión de los alimentos al masticarlos y mezclarlos con la saliva?",
+      "visual": "<span>Paso 1 de la digestión</span>",
+      "options": ["En el estómago", "En la boca", "En el intestino", "En el corazón"],
+      "answer": 1,
+      "hint": "Es el primer lugar por donde entra la comida.",
+      "explanation": "La digestión empieza en la boca con los dientes y la saliva."
+    },
+    {
+      "id": "s1p3_n2",
+      "subject": "naturales",
+      "topic": "Mezclas",
+      "emoji": "🧪",
+      "q": "Cuando disuelves sal en agua y ya no puedes ver los granitos a simple vista, ¿qué tipo de mezcla es?",
+      "visual": "<span>💧 Agua + 🧂 Sal disuelta</span>",
+      "options": ["Mezcla homogénea", "Mezcla heterogénea", "Sustancia sólida", "Combustión"],
+      "answer": 0,
+      "hint": "En las mezclas «homo-» todo se ve igual y no se distinguen los componentes.",
+      "explanation": "Es una mezcla homogénea porque sus componentes no se distinguen a simple vista."
+    },
+    {
+      "id": "s1p3_s1",
+      "subject": "sociales",
+      "topic": "Patrimonio de Castilla y León",
+      "emoji": "🏰",
+      "q": "¿Qué ciudad de Castilla y León es famosa por su Muralla medieval completa con 87 torreones?",
+      "visual": "<span>Patrimonio de la Humanidad en Castilla y León</span>",
+      "options": ["Ávila", "Sevilla", "Valencia", "Bilbao"],
+      "answer": 0,
+      "hint": "Es la capital de provincia más alta de España y empieza por A.",
+      "explanation": "La Muralla de Ávila es uno de los monumentos medievales mejor conservados de Europa."
+    },
+    {
+      "id": "s1p3_s2",
+      "subject": "sociales",
+      "topic": "Puntos cardinales",
+      "emoji": "🧭",
+      "q": "Si por la mañana miras hacia donde sale el Sol, ¿hacia qué punto cardinal estás mirando?",
+      "visual": "<span>🌅 Amanecer = ?</span>",
+      "options": ["Norte", "Sur", "Este", "Oeste"],
+      "answer": 2,
+      "hint": "El Sol siempre sale por el mismo lado y se esconde por el Oeste.",
+      "explanation": "El Sol sale siempre por el Este y se pone por el Oeste."
+    },
+    {
+      "id": "s1p3_en1",
+      "subject": "ingles",
+      "lang": "en-GB",
+      "topic": "Animals and habitats",
+      "emoji": "🐬",
+      "q": "Where do dolphins and whales live?",
+      "visual": "<span>🐬 🐋</span>",
+      "options": ["In the desert", "In the ocean", "In the forest", "In the mountains"],
+      "answer": 1,
+      "hint": "«Dolphins» son delfines y «whales» son ballenas.",
+      "explanation": "Los delfines y las ballenas viven en el océano: «In the ocean»."
+    },
+    {
+      "id": "s1p3_en2",
+      "subject": "ingles",
+      "lang": "en-GB",
+      "topic": "Present continuous",
+      "emoji": "📖",
+      "q": "Complete the sentence: «Look! She ___ a book right now.»",
+      "visual": "<span>Happening right now (ahora mismo)</span>",
+      "options": ["read", "reads", "is reading", "reading"],
+      "answer": 2,
+      "hint": "Para lo que pasa «right now» usamos «is / are + verbo-ing».",
+      "explanation": "Con «she» en presente continuo decimos «She is reading a book right now»."
+    }
+  ]
+}

@@ -2,9 +2,21 @@
   "packs": [
     {
       "id": "semana-01",
-      "title": "Semana 1 · Repaso general",
+      "title": "Semana 1 · Práctica 1 (Repaso general)",
       "file": "data/semana-01.json",
       "description": "32 retos cortos (8 por materia) de Matemáticas, Lengua, Naturales y Sociales."
+    },
+    {
+      "id": "semana-01-practica-2",
+      "title": "Semana 1 · Práctica 2 (CyL + Inglés)",
+      "file": "data/semana-01-practica-2.json",
+      "description": "10 retos cortos (2 por materia): romanos, agudas, invertebrados, Pisuerga, Cordillera Cantábrica e Inglés."
+    },
+    {
+      "id": "semana-01-practica-3",
+      "title": "Semana 1 · Práctica 3 (CyL + Inglés)",
+      "file": "data/semana-01-practica-3.json",
+      "description": "10 retos cortos (2 por materia): tiempo, triángulos, llanas, digestión, Muralla de Ávila e Inglés."
     },
     {
       "id": "semana-02-practica-1",
