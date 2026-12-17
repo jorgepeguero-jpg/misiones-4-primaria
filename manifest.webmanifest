@@ -1,0 +1,22 @@
+{
+  "name": "Misiones de 4.º de Primaria",
+  "short_name": "Misiones 4.º",
+  "description": "Retos semanales de 4.º de Primaria para Andrew",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7ff",
+  "theme_color": "#4f46e5",
+  "lang": "es-ES",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "packs": [
+    {
+      "id": "semana-01",
+      "title": "Semana 1 · Repaso general",
+      "file": "data/semana-01.json",
+      "description": "32 retos cortos (8 por materia) de Matemáticas, Lengua, Naturales y Sociales."
+    }
+  ]
+}

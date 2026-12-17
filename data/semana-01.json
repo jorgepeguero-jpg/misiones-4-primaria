@@ -1,0 +1,338 @@
+{
+  "id": "semana-01",
+  "title": "Semana 1 · Repaso general",
+  "subjects": [
+    {
+      "id": "matematicas",
+      "name": "Matemáticas",
+      "short": "Mates",
+      "emoji": "🧮",
+      "medal": "Explorador de Mates",
+      "desc": "Cálculo, fracciones, euros, ángulos y problemas divertidos."
+    },
+    {
+      "id": "lengua",
+      "name": "Lengua Castellana",
+      "short": "Lengua",
+      "emoji": "📚",
+      "medal": "Maestro de Palabras",
+      "desc": "Acentos, lectura rápida, sinónimos, verbos y ortografía."
+    },
+    {
+      "id": "naturales",
+      "name": "Ciencias Naturales",
+      "short": "Naturales",
+      "emoji": "🌿",
+      "medal": "Científico Curioso",
+      "desc": "Animales, cuerpo humano, energía, materia y reciclaje."
+    },
+    {
+      "id": "sociales",
+      "name": "Ciencias Sociales",
+      "short": "Sociales",
+      "emoji": "🗺️",
+      "medal": "Viajero de España",
+      "desc": "Ríos, mapas, el Sistema Solar, Historia de España y clima."
+    }
+  ],
+  "breaks": [
+    { "emoji": "⭐", "text": "Haz 10 saltos de estrella tocando el cielo con las manos." },
+    { "emoji": "🐧", "text": "Camina como un pingüino hasta la puerta y vuelve sonriendo." },
+    { "emoji": "🌬️", "text": "Inhala hondo 4 segundos, aguanta 2 y suelta el aire como un dragón (3 veces)." },
+    { "emoji": "🐸", "text": "Da 5 saltitos de rana suaves en el mismo sitio." },
+    { "emoji": "🤸", "text": "Estira los brazos hacia arriba, luego a la izquierda y luego a la derecha." },
+    { "emoji": "🦩", "text": "Mantén el equilibrio sobre un pie 10 segundos… ¡y cambia al otro!" },
+    { "emoji": "👏", "text": "Choca tus manos 10 veces siguiendo el ritmo: lento, rápido, lento, rápido." },
+    { "emoji": "💧", "text": "Levanta los hombros, relájalos y bebe un sorbito de agua fresca." }
+  ],
+  "questions": [
+    {
+      "id": "s1_m1", "subject": "matematicas", "topic": "Valor posicional", "emoji": "🔢",
+      "q": "En el número 48.250, ¿qué valor tiene la cifra 8?",
+      "visual": "<span>4</span><strong style=\"font-size:26px;color:#2563eb;text-decoration:underline;\">8</strong><span>.250</span>",
+      "options": ["800", "8.000", "80", "80.000"],
+      "answer": 1,
+      "hint": "Cuenta cuántos números hay a la derecha del 8.",
+      "explanation": "El 8 está en las unidades de millar, así que vale 8.000."
+    },
+    {
+      "id": "s1_m2", "subject": "matematicas", "topic": "Multiplicación por 2 cifras", "emoji": "⚽",
+      "q": "Cada sobre trae 12 cromos. Si compras 15 sobres, ¿cuántos cromos tendrás?",
+      "visual": "<span>12 cromos × 15 sobres = ?</span>",
+      "options": ["150 cromos", "170 cromos", "180 cromos", "200 cromos"],
+      "answer": 2,
+      "hint": "Truco rápido: haz 12 × 10 = 120 y luego suma 12 × 5 = 60.",
+      "explanation": "12 × 10 = 120 y 12 × 5 = 60. ¡120 + 60 = 180 cromos!"
+    },
+    {
+      "id": "s1_m3", "subject": "matematicas", "topic": "División con resto", "emoji": "🍕",
+      "q": "Repartes 29 porciones de pizza entre 4 amigos en partes iguales. ¿Cuántas sobran?",
+      "visual": "<span>29 ÷ 4 = 7 para cada uno… ¿y el resto?</span>",
+      "options": ["Sobra 1", "Sobran 2", "Sobran 3", "No sobra ninguna"],
+      "answer": 0,
+      "hint": "Multiplica 4 × 7 y mira cuánto falta para llegar a 29.",
+      "explanation": "4 × 7 = 28. De 28 a 29 sobra 1 porción."
+    },
+    {
+      "id": "s1_m4", "subject": "matematicas", "topic": "Fracciones", "emoji": "🍫",
+      "q": "Si comes 2/6 de una tableta y luego otros 3/6, ¿cuánto has comido en total?",
+      "visual": "<div class=\"fraction-bar\"><span class=\"frac-cell filled\"></span><span class=\"frac-cell filled\"></span><span class=\"frac-cell filled-pink\"></span><span class=\"frac-cell filled-pink\"></span><span class=\"frac-cell filled-pink\"></span><span class=\"frac-cell\"></span></div><span>2/6 + 3/6</span>",
+      "options": ["5/12", "6/6", "5/6", "1/6"],
+      "answer": 2,
+      "hint": "Cuando tienen el mismo denominador (6), solo se suman los números de arriba.",
+      "explanation": "Al sumar 2/6 + 3/6 se mantiene el 6 abajo: ¡5/6 de la tableta!"
+    },
+    {
+      "id": "s1_m5", "subject": "matematicas", "topic": "Decimales y euros", "emoji": "💶",
+      "q": "Un batido cuesta 2,50 € y pagas con un billete de 5 €. ¿Cuánto te devuelven?",
+      "visual": "<span>5,00 € − 2,50 € = ?</span>",
+      "options": ["2,00 €", "2,50 €", "3,50 €", "1,50 €"],
+      "answer": 1,
+      "hint": "Piensa cuánto le falta a 2,50 € para llegar a 5 €.",
+      "explanation": "2,50 € + 2,50 € son 5,00 €, así que te devuelven 2,50 €."
+    },
+    {
+      "id": "s1_m6", "subject": "matematicas", "topic": "Ángulos", "emoji": "📐",
+      "q": "¿Cómo se llama un ángulo que mide menos de 90° (más cerrado que una esquina de cuaderno)?",
+      "visual": "<svg width=\"80\" height=\"52\" viewBox=\"0 0 80 52\" aria-label=\"Ángulo agudo\"><path d=\"M12 44 L70 44 M12 44 L52 12\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M29 44 A17 17 0 0 0 25 33\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"4\"/></svg><span>&lt; 90°</span>",
+      "options": ["Ángulo agudo", "Ángulo recto", "Ángulo obtuso", "Ángulo llano"],
+      "answer": 0,
+      "hint": "Piensa en la punta «afilada» de un lápiz o una porción pequeña de tarta.",
+      "explanation": "Los ángulos menores de 90° se llaman agudos; el de 90° es recto."
+    },
+    {
+      "id": "s1_m7", "subject": "matematicas", "topic": "Perímetro", "emoji": "🏟️",
+      "q": "Un huerto rectangular mide 8 metros de largo y 4 metros de ancho. ¿Cuál es su perímetro?",
+      "visual": "<span>8 m + 4 m + 8 m + 4 m = ?</span>",
+      "options": ["12 metros", "20 metros", "24 metros", "32 metros"],
+      "answer": 2,
+      "hint": "El perímetro es la suma de los cuatro lados del rectángulo.",
+      "explanation": "8 + 4 + 8 + 4 = 24 metros de valla alrededor."
+    },
+    {
+      "id": "s1_m8", "subject": "matematicas", "topic": "Unidades de medida", "emoji": "📏",
+      "q": "¿Cuántos metros hay en 3 kilómetros y medio (3,5 km)?",
+      "visual": "<span>1 km = 1.000 m</span>",
+      "options": ["350 m", "3.050 m", "3.500 m", "35.000 m"],
+      "answer": 2,
+      "hint": "3 kilómetros son 3.000 m, y medio kilómetro son 500 m.",
+      "explanation": "3.000 m + 500 m = 3.500 metros."
+    },
+    {
+      "id": "s1_l1", "subject": "lengua", "topic": "Acentuación", "emoji": "🎯",
+      "q": "¿Cuál de estas palabras es ESDRÚJULA (la sílaba fuerte es la antepenúltima)?",
+      "visual": "<span>Recuerda: ¡todas las esdrújulas llevan tilde!</span>",
+      "options": ["Camión", "Árbol", "Brújula", "Reloj"],
+      "answer": 2,
+      "hint": "Separa en sílabas dando palmadas: BRÚ-ju-la.",
+      "explanation": "«Brújula» suena más fuerte en la antepenúltima sílaba (BRÚ), por eso es esdrújula."
+    },
+    {
+      "id": "s1_l2", "subject": "lengua", "topic": "Sinónimos", "emoji": "🗣️",
+      "q": "Elige el SINÓNIMO de la palabra «veloz»:",
+      "visual": "<span>Sinónimo = significa lo mismo</span>",
+      "options": ["Lento", "Rápido", "Tranquilo", "Pequeño"],
+      "answer": 1,
+      "hint": "¿Qué palabra puedes usar para decir que un guepardo corre muy…?",
+      "explanation": "«Rápido» y «veloz» significan casi lo mismo."
+    },
+    {
+      "id": "s1_l3", "subject": "lengua", "topic": "Antónimos", "emoji": "🔄",
+      "q": "¿Cuál es el ANTÓNIMO de «generoso»?",
+      "visual": "<span>Antónimo = significa lo contrario</span>",
+      "options": ["Amable", "Tacaño", "Valiente", "Alegre"],
+      "answer": 1,
+      "hint": "Lo contrario de compartir mucho es no querer compartir.",
+      "explanation": "El contrario de generoso es tacaño (o egoísta)."
+    },
+    {
+      "id": "s1_l4", "subject": "lengua", "topic": "Tipos de palabras", "emoji": "🧩",
+      "q": "En «El perro rápido saltó», ¿qué tipo de palabra es «rápido»?",
+      "visual": "<span>El perro <strong style=\"color:#db2777;\">rápido</strong> saltó.</span>",
+      "options": ["Sustantivo", "Verbo", "Adjetivo", "Determinante"],
+      "answer": 2,
+      "hint": "Dice cómo es el perro.",
+      "explanation": "«Rápido» es un adjetivo porque describe una cualidad del perro."
+    },
+    {
+      "id": "s1_l5", "subject": "lengua", "topic": "Prefijos", "emoji": "🧪",
+      "q": "Si añadimos el prefijo «des-» a la palabra «ordenar», ¿qué significa «desordenar»?",
+      "visual": "<span>des- + ordenar</span>",
+      "options": ["Ordenar otra vez", "Hacer lo contrario de ordenar", "Ordenar muy rápido", "Ordenar antes"],
+      "answer": 1,
+      "hint": "Piensa en «peinar» y «despeinar».",
+      "explanation": "El prefijo «des-» indica lo contrario: dejar de estar ordenado."
+    },
+    {
+      "id": "s1_l6", "subject": "lengua", "topic": "Ortografía", "emoji": "✏️",
+      "q": "¿Cuál de estas palabras está escrita correctamente?",
+      "visual": "<span>¿Con B o con V?</span>",
+      "options": ["Cantava", "Jugava", "Saltaba", "Estudiava"],
+      "answer": 2,
+      "hint": "Los verbos acabados en «-aba» se escriben siempre con la misma letra.",
+      "explanation": "Todos los verbos en pasado acabados en -aba, -abas, -ábamos se escriben con B."
+    },
+    {
+      "id": "s1_l7", "subject": "lengua", "topic": "Comprensión lectora", "emoji": "🐙",
+      "q": "Según el texto, ¿por qué se escondió el pulpo?",
+      "visual": "<span style=\"font-weight:600;\">«Un pulpo curioso vio una sombra gigante en el arrecife. Al instante, soltó una nube de tinta y se metió dentro de una grieta.»</span>",
+      "options": ["Para dormir la siesta", "Porque vio una sombra gigante", "Porque tenía mucha hambre", "Para buscar una concha brillante"],
+      "answer": 1,
+      "hint": "Mira la primera frase del texto.",
+      "explanation": "El pulpo reaccionó rápido al ver una sombra gigante en el arrecife."
+    },
+    {
+      "id": "s1_l8", "subject": "lengua", "topic": "Tiempos verbales", "emoji": "⏰",
+      "q": "En «Mañana iremos al parque», el verbo «iremos» está en…",
+      "visual": "<span>Mañana <strong style=\"color:#db2777;\">iremos</strong> al parque.</span>",
+      "options": ["Pasado", "Presente", "Futuro", "Imperativo"],
+      "answer": 2,
+      "hint": "La pista es la palabra «mañana».",
+      "explanation": "«Iremos» expresa una acción que aún no ha pasado: tiempo futuro."
+    },
+    {
+      "id": "s1_n1", "subject": "naturales", "topic": "Seres vivos", "emoji": "🦋",
+      "q": "¿Cuál de estos animales es INVERTEBRADO (no tiene columna vertebral)?",
+      "visual": "<span>Sin huesos ni columna vertebral</span>",
+      "options": ["Delfín", "Águila", "Mariposa", "Rana"],
+      "answer": 2,
+      "hint": "Es un insecto y tiene el esqueleto por fuera (o no tiene huesos).",
+      "explanation": "La mariposa es un insecto invertebrado; el delfín, el águila y la rana son vertebrados."
+    },
+    {
+      "id": "s1_n2", "subject": "naturales", "topic": "Cuerpo humano", "emoji": "🫁",
+      "q": "¿Qué aparato nos permite tomar oxígeno del aire y expulsar dióxido de carbono?",
+      "visual": "<span>Inhalar → Oxígeno · Exhalar → CO₂</span>",
+      "options": ["Aparato digestivo", "Aparato respiratorio", "Aparato locomotor", "Aparato circulatorio"],
+      "answer": 1,
+      "hint": "Ahí trabajan la nariz, la tráquea y los pulmones.",
+      "explanation": "El aparato respiratorio lleva oxígeno a la sangre gracias a los pulmones."
+    },
+    {
+      "id": "s1_n3", "subject": "naturales", "topic": "Estados de la materia", "emoji": "🧊",
+      "q": "Cuando el agua líquida pasa a vapor al calentarla mucho, ese cambio se llama…",
+      "visual": "<span>💧 Líquido + calor → ☁️ Vapor</span>",
+      "options": ["Solidificación", "Fusión", "Evaporación", "Condensación"],
+      "answer": 2,
+      "hint": "Ocurre cuando hierve el agua o se seca la ropa al sol.",
+      "explanation": "El paso de líquido a gas se llama evaporación."
+    },
+    {
+      "id": "s1_n4", "subject": "naturales", "topic": "Energías renovables", "emoji": "🌬️",
+      "q": "¿Qué fuente de energía es RENOVABLE y no se agota?",
+      "visual": "<span>Amiga del planeta 🌍</span>",
+      "options": ["Carbón", "Petróleo", "Energía solar", "Gas natural"],
+      "answer": 2,
+      "hint": "Nos la regala cada día nuestra estrella.",
+      "explanation": "La energía solar (y la eólica) son renovables y no contaminan como el petróleo o el carbón."
+    },
+    {
+      "id": "s1_n5", "subject": "naturales", "topic": "Ecosistemas", "emoji": "🌻",
+      "q": "En un bosque, ¿qué papel cumplen las plantas que fabrican su propio alimento?",
+      "visual": "<span>Sol + agua + CO₂ → alimento</span>",
+      "options": ["Productores", "Depredadores", "Herbívoros", "Descomponedores"],
+      "answer": 0,
+      "hint": "Producen el alimento para otros seres vivos.",
+      "explanation": "Las plantas son productores porque realizan la fotosíntesis."
+    },
+    {
+      "id": "s1_n6", "subject": "naturales", "topic": "Los sentidos", "emoji": "👂",
+      "q": "¿Qué órgano nos ayuda además a mantener el EQUILIBRIO?",
+      "visual": "<span>También recoge los sonidos</span>",
+      "options": ["La piel", "El oído", "La lengua", "La nariz"],
+      "answer": 1,
+      "hint": "Está en los lados de tu cabeza.",
+      "explanation": "El oído interno tiene unos tubitos llenos de líquido que controlan el equilibrio."
+    },
+    {
+      "id": "s1_n7", "subject": "naturales", "topic": "Hábitos saludables", "emoji": "😴",
+      "q": "¿Qué ayuda MÁS a tu cerebro a concentrarse y recargar energía cada día?",
+      "visual": "<span>Superpoder diario de 9 a 10 años</span>",
+      "options": ["Dormir pocas horas y mirar pantallas", "Dormir bien, moverse y beber agua", "Comer solo chucherías", "No salir nunca al aire libre"],
+      "answer": 1,
+      "hint": "Piensa en qué necesita tu cuerpo para estar fuerte y despierto.",
+      "explanation": "Dormir bien, moverse y beber agua cuidan tu cerebro y tu atención."
+    },
+    {
+      "id": "s1_n8", "subject": "naturales", "topic": "Reciclaje en España", "emoji": "♻️",
+      "q": "En España, ¿en qué contenedor se tiran las botellas de plástico y las latas?",
+      "visual": "<span>🟡 · 🔵 · 🟢 · 🟤</span>",
+      "options": ["Contenedor azul", "Contenedor verde", "Contenedor amarillo", "Contenedor marrón"],
+      "answer": 2,
+      "hint": "No es el de papel (azul) ni el de vidrio (verde).",
+      "explanation": "Los envases de plástico, latas y briks van al contenedor amarillo."
+    },
+    {
+      "id": "s1_s1", "subject": "sociales", "topic": "Organización de España", "emoji": "🇪🇸",
+      "q": "¿Cuántas comunidades autónomas forman España (además de Ceuta y Melilla)?",
+      "visual": "<span>Mapa político de España</span>",
+      "options": ["12 comunidades", "15 comunidades", "17 comunidades", "20 comunidades"],
+      "answer": 2,
+      "hint": "Está entre 15 y 19.",
+      "explanation": "España tiene 17 comunidades autónomas y 2 ciudades autónomas: Ceuta y Melilla."
+    },
+    {
+      "id": "s1_s2", "subject": "sociales", "topic": "Ríos de España", "emoji": "🌊",
+      "q": "¿Cuál es el río MÁS LARGO de España?",
+      "visual": "<span>Nace en Teruel y llega hasta el mar</span>",
+      "options": ["Río Ebro", "Río Tajo", "Río Guadalquivir", "Río Duero"],
+      "answer": 1,
+      "hint": "Pasa por Toledo y desemboca en el océano Atlántico (Portugal).",
+      "explanation": "El Tajo es el río más largo de la península ibérica; el Ebro es el más caudaloso de España."
+    },
+    {
+      "id": "s1_s3", "subject": "sociales", "topic": "Relieve de España", "emoji": "🌋",
+      "q": "¿Cuál es el pico MÁS ALTO de toda España?",
+      "visual": "<span>Está en las Islas Canarias (Tenerife)</span>",
+      "options": ["Mulhacén", "Aneto", "Teide", "Veleta"],
+      "answer": 2,
+      "hint": "¡Es un volcán famoso que mide 3.715 metros!",
+      "explanation": "El Teide, en Tenerife, es el pico más alto de España."
+    },
+    {
+      "id": "s1_s4", "subject": "sociales", "topic": "La Tierra y el Sol", "emoji": "🌍",
+      "q": "¿Qué movimiento de la Tierra provoca el día y la noche?",
+      "visual": "<span>Dura 24 horas (1 día completo)</span>",
+      "options": ["Traslación", "Rotación", "Órbita lunar", "Eclipse"],
+      "answer": 1,
+      "hint": "Es como una peonza girando sobre sí misma.",
+      "explanation": "La rotación (giro sobre su eje) produce el día y la noche; la traslación dura un año y crea las estaciones."
+    },
+    {
+      "id": "s1_s5", "subject": "sociales", "topic": "Orientación y mapas", "emoji": "🧭",
+      "q": "Si el Sol sale por el ESTE, ¿por dónde se pone al atardecer?",
+      "visual": "<span>Norte ↑ · Sur ↓ · Este → · ? ←</span>",
+      "options": ["Por el Norte", "Por el Sur", "Por el Oeste", "Por el Sureste"],
+      "answer": 2,
+      "hint": "Es el lado opuesto al Este en la brújula.",
+      "explanation": "El Sol aparece por el Este y se oculta por el Oeste."
+    },
+    {
+      "id": "s1_s6", "subject": "sociales", "topic": "Historia de España", "emoji": "🏛️",
+      "q": "¿Qué antiguo pueblo construyó acueductos, calzadas y teatros como el de Mérida o Segovia?",
+      "visual": "<span>Edad Antigua en Hispania</span>",
+      "options": ["Los romanos", "Los vikingos", "Los egipcios", "Los mayas"],
+      "answer": 0,
+      "hint": "Llamaron a la península «Hispania» y hablaban latín.",
+      "explanation": "Los romanos construyeron el acueducto de Segovia y el teatro romano de Mérida."
+    },
+    {
+      "id": "s1_s7", "subject": "sociales", "topic": "Tiempo y clima", "emoji": "🌦️",
+      "q": "¿Cuál de estas frases describe el CLIMA y no solo el tiempo de hoy?",
+      "visual": "<span>Tiempo = hoy · Clima = muchos años</span>",
+      "options": ["Hoy llueve mucho en Valencia.", "En Andalucía los veranos suelen ser muy calurosos.", "Mañana hará viento en Madrid.", "Esta tarde hay niebla."],
+      "answer": 1,
+      "hint": "Busca la frase que cuenta cómo suele ser un lugar durante años.",
+      "explanation": "El clima describe las temperaturas y lluvias habituales de una zona durante muchos años."
+    },
+    {
+      "id": "s1_s8", "subject": "sociales", "topic": "Ciudadanía", "emoji": "🤝",
+      "q": "Si queremos un barrio más limpio y justo, ¿qué acción es un buen hábito ciudadano?",
+      "visual": "<span>Vivimos juntos en comunidad</span>",
+      "options": ["Tirar papeles al suelo si nadie mira", "Cuidar los parques y respetar los turnos", "Hablar siempre gritando en clase", "Dejar los grifos abiertos"],
+      "answer": 1,
+      "hint": "Piensa en lo que ayuda a que todos estemos a gusto.",
+      "explanation": "Cuidar los espacios compartidos y respetar a los demás nos hace buenos ciudadanos."
+    }
+  ]
+}
