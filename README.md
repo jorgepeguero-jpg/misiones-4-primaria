@@ -50,12 +50,16 @@ En el iPad:
 
 Con esto, cada respuesta (y también un botón **Enviar ahora a Google Sheets** en el Informe) se registrará automáticamente en tu hoja con fecha, materia, tema, respuesta dada y si acertó o falló.
 
-## 4. Prompts listos para seguir alimentando pruebas en Antigravity
+## 4. Estándar semanal y prompts para seguir alimentando pruebas en Antigravity
+
+- **Currículo de referencia:** Santillana 4.º de Primaria (adaptación de **Castilla y León**) + **Inglés** (nivel A1).
+- **Frecuencia estándar:** **3 prácticas por semana** (`data/semana-XX-practica-1.json`, `-2.json`, `-3.json`), con 10 retos cortos por práctica (2 de Matemáticas, 2 de Lengua, 2 de Ciencias Naturales, 2 de Ciencias Sociales de CyL y 2 de Inglés).
+- **Regla de histórico:** **Nunca borrar paquetes ni IDs de preguntas anteriores** para conservar siempre el historial de respuestas en el iPad y en Google Sheets.
 
 Copia y pega cualquiera de estos en Antigravity:
 
-- **Nueva semana:**
-  > Crea `data/semana-02.json` siguiendo exactamente el esquema de `data/semana-01.json` con 8 retos cortos de 4.º de Primaria en España (2 de Matemáticas sobre fracciones y divisiones, 2 de Lengua sobre acentuación y verbos, 2 de Ciencias Naturales sobre ecosistemas y energía, y 2 de Ciencias Sociales sobre ríos y clima de España). Regístralo también en `data/manifest.json`.
+- **Nueva semana (3 prácticas):**
+  > Crea las 3 prácticas de la Semana X (`data/semana-0X-practica-1.json`, `2` y `3`) siguiendo el estándar de Santillana 4.º de Primaria (adaptación Castilla y León) + Inglés, con 10 retos cortos por práctica (2 por materia). Regístralas en `data/manifest.json` sin borrar las semanas anteriores y súbelo a GitHub Pages.
 
 - **Reforzar fallos detectados:**
-  > Mi hijo falló estas preguntas en el último informe: [pega aquí los temas]. Añade un paquete `data/refuerzo-01.json` con 6 retos divertidos y cortos para reforzar únicamente esos conceptos, con pistas muy claras y explicaciones de 1 frase. Regístralo en `data/manifest.json`.
+  > Lee la hoja de Google Sheets de Andrew, detecta qué preguntas falló y añade un paquete `data/refuerzo-01.json` con retos divertidos y cortos para reforzar esos conceptos, sin borrar resultados previos. Regístralo en `data/manifest.json` y publícalo.

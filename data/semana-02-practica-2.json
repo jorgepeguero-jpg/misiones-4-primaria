@@ -1,0 +1,176 @@
+{
+  "id": "semana-02-practica-2",
+  "title": "Semana 2 · Práctica 2",
+  "subjects": [
+    {
+      "id": "matematicas",
+      "name": "Matemáticas",
+      "short": "Mates",
+      "emoji": "🧮",
+      "medal": "Explorador de Mates",
+      "desc": "Divisiones, fracciones, medida y cálculo mental."
+    },
+    {
+      "id": "lengua",
+      "name": "Lengua Castellana",
+      "short": "Lengua",
+      "emoji": "📚",
+      "medal": "Maestro de Palabras",
+      "desc": "Sustantivos, adjetivos, verbos y ortografía (Santillana)."
+    },
+    {
+      "id": "naturales",
+      "name": "Ciencias Naturales",
+      "short": "Naturales",
+      "emoji": "🌿",
+      "medal": "Científico Curioso",
+      "desc": "Ecosistemas, materia, cambios de estado y salud."
+    },
+    {
+      "id": "sociales",
+      "name": "Ciencias Sociales",
+      "short": "Sociales",
+      "emoji": "🗺️",
+      "medal": "Viajero de CyL",
+      "desc": "Relieve y clima de Castilla y León y España."
+    },
+    {
+      "id": "ingles",
+      "name": "Inglés",
+      "short": "Inglés",
+      "emoji": "🇬🇧",
+      "medal": "English Explorer",
+      "desc": "Likes/dislikes, comida y preposiciones de lugar."
+    }
+  ],
+  "breaks": [
+    { "emoji": "🦩", "text": "Mantén el equilibrio sobre un pie 10 segundos… ¡y cambia al otro!" },
+    { "emoji": "👏", "text": "Choca tus manos 10 veces siguiendo el ritmo: lento, rápido, lento, rápido." },
+    { "emoji": "⭐", "text": "Haz 10 saltos de estrella tocando el cielo con las manos." },
+    { "emoji": "🌬️", "text": "Inhala hondo 4 segundos, aguanta 2 y suelta el aire como un dragón (3 veces)." }
+  ],
+  "questions": [
+    {
+      "id": "s2p2_m1",
+      "subject": "matematicas",
+      "topic": "División exacta",
+      "emoji": "📦",
+      "q": "En una biblioteca colocan 96 libros en 4 estanterías iguales. ¿Cuántos libros van en cada estantería?",
+      "visual": "<span>96 ÷ 4 = ?</span>",
+      "options": ["22 libros", "24 libros", "26 libros", "28 libros"],
+      "answer": 1,
+      "hint": "Divide primero 80 ÷ 4 = 20 y luego 16 ÷ 4 = 4.",
+      "explanation": "96 ÷ 4 = 24 libros en cada estantería (24 × 4 = 96)."
+    },
+    {
+      "id": "s2p2_m2",
+      "subject": "matematicas",
+      "topic": "Fracciones comparadas",
+      "emoji": "🍰",
+      "q": "¿Qué fracción es MAYOR: 3/8 o 5/8?",
+      "visual": "<span>3/8  ⬜  5/8</span>",
+      "options": ["3/8 es mayor", "5/8 es mayor", "Son iguales", "No se pueden comparar"],
+      "answer": 1,
+      "hint": "Cuando dos fracciones tienen el mismo denominador (8), es mayor la que tiene el numerador más grande.",
+      "explanation": "5/8 es mayor que 3/8 porque 5 trozos de 8 son más que 3 trozos de 8."
+    },
+    {
+      "id": "s2p2_l1",
+      "subject": "lengua",
+      "topic": "Tiempos verbales",
+      "emoji": "⏳",
+      "q": "¿En qué tiempo está el verbo de la frase «Mañana visitaremos el museo»?",
+      "visual": "<span>Mañana <strong>visitaremos</strong> el museo</span>",
+      "options": ["Pasado", "Presente", "Futuro", "Infinitivo"],
+      "answer": 2,
+      "hint": "La palabra «mañana» indica algo que todavía no ha ocurrido.",
+      "explanation": "«Visitaremos» está en futuro porque expresa una acción que ocurrirá después."
+    },
+    {
+      "id": "s2p2_l2",
+      "subject": "lengua",
+      "topic": "Ortografía b y v",
+      "emoji": "✏️",
+      "q": "¿Cuál de estas palabras está escrita CORRECTAMENTE?",
+      "visual": "<span>Regla de la b: verbos terminados en -bir (excepto hervir, servir y vivir)</span>",
+      "options": ["escrivir", "recivir", "subir", "prohivir"],
+      "answer": 2,
+      "hint": "Los verbos acabados en -bir se escriben con b (salvo hervir, servir y vivir).",
+      "explanation": "«Subir» se escribe con b, igual que escribir, recibir y prohibir."
+    },
+    {
+      "id": "s2p2_n1",
+      "subject": "naturales",
+      "topic": "Cambios de estado",
+      "emoji": "🧊",
+      "q": "Cuando el hielo pasa de estado sólido a estado líquido por el calor, ¿cómo se llama ese cambio?",
+      "visual": "<span>🧊 Sólido → 💧 Líquido</span>",
+      "options": ["Solidificación", "Fusión", "Evaporación", "Condensación"],
+      "answer": 1,
+      "hint": "Piensa en cuando algo se «funde» o se derrite.",
+      "explanation": "El paso de sólido a líquido se llama fusión."
+    },
+    {
+      "id": "s2p2_n2",
+      "subject": "naturales",
+      "topic": "Cadenas alimentarias",
+      "emoji": "🦉",
+      "q": "En un ecosistema, ¿qué papel cumplen las plantas que fabrican su propio alimento?",
+      "visual": "<span>🌿 Planta → 🐇 Conejo → 🦊 Zorro</span>",
+      "options": ["Productores", "Consumidores primarios", "Consumidores secundarios", "Descomponedores"],
+      "answer": 0,
+      "hint": "Empiezan la cadena porque «producen» su propio alimento con la luz del sol.",
+      "explanation": "Las plantas son los productores de la cadena alimentaria."
+    },
+    {
+      "id": "s2p2_s1",
+      "subject": "sociales",
+      "topic": "Relieve de Castilla y León",
+      "emoji": "⛰️",
+      "q": "¿Qué gran llanura elevada ocupa el centro de Castilla y León?",
+      "visual": "<span>Rodeada por la Cordillera Cantábrica, el Sistema Ibérico y el Sistema Central</span>",
+      "options": ["La Depresión del Ebro", "La Meseta Norte (Submeseta Norte)", "Los Pirineos", "La Llanura del Guadalquivir"],
+      "answer": 1,
+      "hint": "Su nombre empieza por «Meseta» y está en la mitad norte de España.",
+      "explanation": "Castilla y León ocupa la Submeseta Norte, una gran llanura elevada rodeada de montañas."
+    },
+    {
+      "id": "s2p2_s2",
+      "subject": "sociales",
+      "topic": "Clima de Castilla y León",
+      "emoji": "🌡️",
+      "q": "¿Cómo es el clima mediterráneo de interior típico de Castilla y León?",
+      "visual": "<span>❄️ Inviernos fríos · ☀️ Veranos calurosos</span>",
+      "options": ["Temperaturas siempre iguales todo el año", "Inviernos fríos, veranos calurosos y lluvias moderadas o escasas", "Llueve casi todos los días del año", "Es un clima tropical con selva"],
+      "answer": 1,
+      "hint": "Al estar lejos del mar, hace mucho frío en invierno y calor en verano.",
+      "explanation": "En el clima mediterráneo de interior los inviernos son fríos, los veranos calurosos y las lluvias son escasas en verano."
+    },
+    {
+      "id": "s2p2_en1",
+      "subject": "ingles",
+      "lang": "en-GB",
+      "topic": "Prepositions of place",
+      "emoji": "🐱",
+      "q": "«The cat is ___ the table.» ¿Qué preposición significa «debajo de»?",
+      "visual": "<span>🪑 table  ⬇️  🐱 cat</span>",
+      "options": ["on", "under", "behind", "between"],
+      "answer": 1,
+      "hint": "«On» es encima, «behind» es detrás, ¿cuál es debajo?",
+      "explanation": "«Under» significa debajo de: «The cat is under the table»."
+    },
+    {
+      "id": "s2p2_en2",
+      "subject": "ingles",
+      "lang": "en-GB",
+      "topic": "Likes and dislikes",
+      "emoji": "🍓",
+      "q": "Complete the question: «___ you like strawberries?»",
+      "visual": "<span>🍓 Yes, I do! / No, I don't.</span>",
+      "options": ["Does", "Do", "Are", "Is"],
+      "answer": 1,
+      "hint": "Mira la respuesta: «Yes, I do!» usa el mismo auxiliar.",
+      "explanation": "Con «you» preguntamos con «Do»: «Do you like strawberries?»."
+    }
+  ]
+}

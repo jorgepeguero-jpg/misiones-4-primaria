@@ -5,6 +5,24 @@
       "title": "Semana 1 · Repaso general",
       "file": "data/semana-01.json",
       "description": "32 retos cortos (8 por materia) de Matemáticas, Lengua, Naturales y Sociales."
+    },
+    {
+      "id": "semana-02-practica-1",
+      "title": "Semana 2 · Práctica 1 (CyL + Inglés)",
+      "file": "data/semana-02-practica-1.json",
+      "description": "10 retos cortos (2 por materia): Mates, Lengua, Naturales, Sociales de Castilla y León e Inglés."
+    },
+    {
+      "id": "semana-02-practica-2",
+      "title": "Semana 2 · Práctica 2 (CyL + Inglés)",
+      "file": "data/semana-02-practica-2.json",
+      "description": "10 retos cortos (2 por materia): divisiones, fracciones, verbos, ecosistemas, Meseta Norte e Inglés."
+    },
+    {
+      "id": "semana-02-practica-3",
+      "title": "Semana 2 · Práctica 3 (CyL + Inglés)",
+      "file": "data/semana-02-practica-3.json",
+      "description": "10 retos cortos (2 por materia): medidas, polígonos, energías, Atapuerca, Acueducto de Segovia e Inglés."
     }
   ]
 }

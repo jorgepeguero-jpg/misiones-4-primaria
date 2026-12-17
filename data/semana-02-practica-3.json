@@ -1,0 +1,176 @@
+{
+  "id": "semana-02-practica-3",
+  "title": "Semana 2 · Práctica 3",
+  "subjects": [
+    {
+      "id": "matematicas",
+      "name": "Matemáticas",
+      "short": "Mates",
+      "emoji": "🧮",
+      "medal": "Explorador de Mates",
+      "desc": "Unidades de medida, polígonos y problemas."
+    },
+    {
+      "id": "lengua",
+      "name": "Lengua Castellana",
+      "short": "Lengua",
+      "emoji": "📚",
+      "medal": "Maestro de Palabras",
+      "desc": "Determinantes, sinónimos y comprensión lectora."
+    },
+    {
+      "id": "naturales",
+      "name": "Ciencias Naturales",
+      "short": "Naturales",
+      "emoji": "🌿",
+      "medal": "Científico Curioso",
+      "desc": "Energías renovables, mezclas y cuerpo humano."
+    },
+    {
+      "id": "sociales",
+      "name": "Ciencias Sociales",
+      "short": "Sociales",
+      "emoji": "🗺️",
+      "medal": "Viajero de CyL",
+      "desc": "Historia y patrimonio de Castilla y León."
+    },
+    {
+      "id": "ingles",
+      "name": "Inglés",
+      "short": "Inglés",
+      "emoji": "🇬🇧",
+      "medal": "English Explorer",
+      "desc": "There is / There are y habilidades (can / can't)."
+    }
+  ],
+  "breaks": [
+    { "emoji": "🐸", "text": "Da 5 saltitos de rana suaves en el mismo sitio." },
+    { "emoji": "🤸", "text": "Estira los brazos hacia arriba, luego a la izquierda y luego a la derecha." },
+    { "emoji": "💧", "text": "Levanta los hombros, relájalos y bebe un sorbito de agua fresca." },
+    { "emoji": "⭐", "text": "Haz 10 saltos de estrella tocando el cielo con las manos." }
+  ],
+  "questions": [
+    {
+      "id": "s2p3_m1",
+      "subject": "matematicas",
+      "topic": "Unidades de longitud",
+      "emoji": "📏",
+      "q": "Una pista de atletismo mide 2 kilómetros y 350 metros. ¿Cuántos metros mide en total?",
+      "visual": "<span>1 km = 1.000 m → 2 km + 350 m = ?</span>",
+      "options": ["235 m", "2.035 m", "2.350 m", "23.500 m"],
+      "answer": 2,
+      "hint": "2 kilómetros son 2.000 metros; súmale 350 metros.",
+      "explanation": "2 km = 2.000 m, y 2.000 + 350 = 2.350 metros."
+    },
+    {
+      "id": "s2p3_m2",
+      "subject": "matematicas",
+      "topic": "Polígonos",
+      "emoji": "🔷",
+      "q": "¿Cómo se llama un polígono que tiene 6 lados y 6 vértices?",
+      "visual": "<span>Cuenta los lados de una celda de colmena 🍯</span>",
+      "options": ["Pentágono", "Hexágono", "Cuadrilátero", "Octógono"],
+      "answer": 1,
+      "hint": "Penta = 5, Hexa = 6, Octo = 8.",
+      "explanation": "Un polígono de 6 lados se llama hexágono."
+    },
+    {
+      "id": "s2p3_l1",
+      "subject": "lengua",
+      "topic": "Determinantes demostrativos",
+      "emoji": "👉",
+      "q": "En «Aquella montaña está nevada», ¿qué tipo de palabra es «aquella»?",
+      "visual": "<span><strong>Aquella</strong> montaña (indica lejanía)</span>",
+      "options": ["Verbo", "Determinante demostrativo", "Adjetivo", "Sustantivo propio"],
+      "answer": 1,
+      "hint": "Este, ese y aquel indican distancia respecto a quien habla.",
+      "explanation": "«Aquella» es un determinante demostrativo de lejanía que acompaña al sustantivo «montaña»."
+    },
+    {
+      "id": "s2p3_l2",
+      "subject": "lengua",
+      "topic": "Comprensión lectora",
+      "emoji": "📖",
+      "q": "Lee: «Aunque llovía fuerte, Lucía cogió su paraguas amarillo y salió feliz a pasear». ¿Cómo se sentía Lucía?",
+      "visual": "<span>🌧️ + ☂️ = 😊</span>",
+      "options": ["Asustada", "Enfadada", "Contenta", "Aburrida"],
+      "answer": 2,
+      "hint": "Busca un sinónimo de «feliz» en las opciones.",
+      "explanation": "El texto dice que salió «feliz», que es sinónimo de contenta."
+    },
+    {
+      "id": "s2p3_n1",
+      "subject": "naturales",
+      "topic": "Energías renovables",
+      "emoji": "🌬️",
+      "q": "¿Cuál de estas fuentes de energía es RENOVABLE y no se agota?",
+      "visual": "<span>⚡ Energía limpia</span>",
+      "options": ["Carbón", "Petróleo", "Viento (energía eólica)", "Gas natural"],
+      "answer": 2,
+      "hint": "Piensa en los grandes molinos (aerogeneradores) que ves en Castilla y León.",
+      "explanation": "El viento produce energía eólica, que es una fuente de energía renovable."
+    },
+    {
+      "id": "s2p3_n2",
+      "subject": "naturales",
+      "topic": "Aparato respiratorio",
+      "emoji": "🫁",
+      "q": "¿Qué órganos se llenan de aire cuando inspiramos para llevar oxígeno a la sangre?",
+      "visual": "<span>Inhalar aire → 🫁</span>",
+      "options": ["Los riñones", "Los pulmones", "El estómago", "Los huesos"],
+      "answer": 1,
+      "hint": "Tenemos dos dentro del pecho, protegidos por las costillas.",
+      "explanation": "Los pulmones son los órganos del aparato respiratorio que toman el oxígeno del aire."
+    },
+    {
+      "id": "s2p3_s1",
+      "subject": "sociales",
+      "topic": "Prehistoria en Castilla y León",
+      "emoji": "🦴",
+      "q": "¿En qué famosa sierra de Burgos se han encontrado algunos de los restos humanos más antiguos de Europa?",
+      "visual": "<span>Yacimiento Patrimonio de la Humanidad en Burgos</span>",
+      "options": ["Sierra Nevada", "Atapuerca", "Teide", "Montserrat"],
+      "answer": 1,
+      "hint": "Empieza por «Ata-» y está muy cerca de la ciudad de Burgos.",
+      "explanation": "En los yacimientos de la Sierra de Atapuerca (Burgos) se hallaron restos prehistóricos clave de Europa."
+    },
+    {
+      "id": "s2p3_s2",
+      "subject": "sociales",
+      "topic": "Edad Antigua en Castilla y León",
+      "emoji": "🏛️",
+      "q": "¿Qué famoso monumento romano lleva agua sobre grandes arcos de piedra en Segovia?",
+      "visual": "<span>Construido por los romanos hace casi 2.000 años</span>",
+      "options": ["El Acueducto de Segovia", "La Alhambra", "La Sagrada Familia", "La Torre de Hércules"],
+      "answer": 0,
+      "hint": "Su nombre viene de «agua» (acue-) y «conducir» (-ducto).",
+      "explanation": "El Acueducto de Segovia es una obra maestra de ingeniería romana en Castilla y León."
+    },
+    {
+      "id": "s2p3_en1",
+      "subject": "ingles",
+      "lang": "en-GB",
+      "topic": "There is / There are",
+      "emoji": "📚",
+      "q": "Choose the right option: «___ three books on my desk.»",
+      "visual": "<span>📕📗📘 Plural (3 books)</span>",
+      "options": ["There is", "There are", "It is", "There am"],
+      "answer": 1,
+      "hint": "Para plural (más de uno) usamos «There are».",
+      "explanation": "Como son tres libros (plural), se dice «There are three books on my desk»."
+    },
+    {
+      "id": "s2p3_en2",
+      "subject": "ingles",
+      "lang": "en-GB",
+      "topic": "Abilities (can / can't)",
+      "emoji": "🐧",
+      "q": "Choose the true sentence about penguins:",
+      "visual": "<span>🐧 Swim: ✅ · Fly: ❌</span>",
+      "options": ["Penguins can fly.", "Penguins can't swim.", "Penguins can swim, but they can't fly.", "Penguins can't walk."],
+      "answer": 2,
+      "hint": "«Can» = puede, «can't» = no puede.",
+      "explanation": "Los pingüinos saben nadar pero no volar: «Penguins can swim, but they can't fly»."
+    }
+  ]
+}

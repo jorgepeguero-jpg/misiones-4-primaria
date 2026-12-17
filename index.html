@@ -25,6 +25,7 @@
       --lang: #db2777; --lang-soft: #fdf2f8; --lang-accent: #f472b6;
       --nat: #059669;  --nat-soft: #ecfdf5;  --nat-accent: #34d399;
       --soc: #d97706;  --soc-soft: #fffbeb;  --soc-accent: #fbbf24;
+      --eng: #7c3aed;  --eng-soft: #f5f3ff;  --eng-accent: #a78bfa;
       --good: #16a34a; --good-bg: #dcfce7;
       --try: #ea580c;  --try-bg: #ffedd5;
       --brand: #4f46e5;
@@ -116,12 +117,15 @@
     .subject-card.lengua { border-color: #fce7f3; }      .subject-card.lengua:hover { border-color: var(--lang-accent); }
     .subject-card.naturales { border-color: #d1fae5; }   .subject-card.naturales:hover { border-color: var(--nat-accent); }
     .subject-card.sociales { border-color: #fef3c7; }    .subject-card.sociales:hover { border-color: var(--soc-accent); }
+    .subject-card.ingles { border-color: #ede9fe; }      .subject-card.ingles:hover { border-color: var(--eng-accent); }
+    .subject-grid > .subject-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
     .subject-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
     .subject-icon { width: 54px; height: 54px; border-radius: 18px; display: grid; place-items: center; font-size: 28px; flex-shrink: 0; }
     .matematicas .subject-icon { background: var(--math-soft); }
     .lengua .subject-icon { background: var(--lang-soft); }
     .naturales .subject-icon { background: var(--nat-soft); }
     .sociales .subject-icon { background: var(--soc-soft); }
+    .ingles .subject-icon { background: var(--eng-soft); }
     .subject-badge { font-size: 12px; font-weight: 800; padding: 5px 10px; border-radius: 999px; background: #f1f5f9; color: var(--ink); }
     .subject-badge.done { background: var(--good-bg); color: #166534; }
     .subject-card h3 { margin: 0; font-size: 20px; font-weight: 900; }
@@ -132,6 +136,7 @@
     .lengua .progress-fill { background: linear-gradient(90deg, #ec4899, #db2777); }
     .naturales .progress-fill { background: linear-gradient(90deg, #10b981, #059669); }
     .sociales .progress-fill { background: linear-gradient(90deg, #f59e0b, #d97706); }
+    .ingles .progress-fill { background: linear-gradient(90deg, #8b5cf6, #7c3aed); }
     .subject-foot { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 700; color: var(--muted); }
     .home-bar {
       margin-top: 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
@@ -550,8 +555,10 @@
       try {
         if (!('speechSynthesis' in window)) { showToast('Lectura en voz no disponible'); return; }
         stopSpeech();
-        const utter = new SpeechSynthesisUtterance(q.q + ' Opciones: ' + q.options.join(', '));
-        utter.lang = 'es-ES'; utter.rate = 0.95; window.speechSynthesis.speak(utter);
+        const lang = q.lang || 'es-ES';
+        const optPrefix = lang.startsWith('en') ? ' Options: ' : ' Opciones: ';
+        const utter = new SpeechSynthesisUtterance(q.q + optPrefix + q.options.join(', '));
+        utter.lang = lang; utter.rate = 0.95; window.speechSynthesis.speak(utter);
       } catch (e) {}
     }
 

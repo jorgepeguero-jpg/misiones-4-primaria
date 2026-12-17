@@ -1,0 +1,178 @@
+{
+  "id": "semana-02-practica-1",
+  "title": "Semana 2 · Práctica 1",
+  "subjects": [
+    {
+      "id": "matematicas",
+      "name": "Matemáticas",
+      "short": "Mates",
+      "emoji": "🧮",
+      "medal": "Explorador de Mates",
+      "desc": "Números de 6 cifras, multiplicaciones, fracciones y medidas."
+    },
+    {
+      "id": "lengua",
+      "name": "Lengua Castellana",
+      "short": "Lengua",
+      "emoji": "📚",
+      "medal": "Maestro de Palabras",
+      "desc": "Acentuación, prefijos, verbos y ortografía (Santillana)."
+    },
+    {
+      "id": "naturales",
+      "name": "Ciencias Naturales",
+      "short": "Naturales",
+      "emoji": "🌿",
+      "medal": "Científico Curioso",
+      "desc": "Plantas, animales, ecosistemas, cuerpo humano y energía."
+    },
+    {
+      "id": "sociales",
+      "name": "Ciencias Sociales",
+      "short": "Sociales",
+      "emoji": "🗺️",
+      "medal": "Viajero de CyL",
+      "desc": "Castilla y León, ríos, relieve, clima e Historia."
+    },
+    {
+      "id": "ingles",
+      "name": "Inglés",
+      "short": "Inglés",
+      "emoji": "🇬🇧",
+      "medal": "English Explorer",
+      "desc": "Vocabulario, rutinas, horas y gramática de 4.º de Primaria."
+    }
+  ],
+  "breaks": [
+    { "emoji": "⭐", "text": "Haz 10 saltos de estrella tocando el cielo con las manos." },
+    { "emoji": "🐧", "text": "Camina como un pingüino hasta la puerta y vuelve sonriendo." },
+    { "emoji": "🌬️", "text": "Inhala hondo 4 segundos, aguanta 2 y suelta el aire como un dragón (3 veces)." },
+    { "emoji": "🐸", "text": "Da 5 saltitos de rana suaves en el mismo sitio." },
+    { "emoji": "🤸", "text": "Estira los brazos hacia arriba, luego a la izquierda y luego a la derecha." },
+    { "emoji": "💧", "text": "Relaja los hombros y bebe un sorbito de agua fresca." }
+  ],
+  "questions": [
+    {
+      "id": "s2p1_m1",
+      "subject": "matematicas",
+      "topic": "Números de 6 cifras",
+      "emoji": "🔢",
+      "q": "¿Cómo se escribe con cifras «trescientos cuatro mil cincuenta»?",
+      "visual": "<span>300.000 + 4.000 + 50 = ?</span>",
+      "options": ["340.050", "304.050", "304.500", "34.050"],
+      "answer": 1,
+      "hint": "Fíjate en los ceros: no hay decenas de millar ni centenas.",
+      "explanation": "Trescientos cuatro mil (304.000) más cincuenta (50) es 304.050."
+    },
+    {
+      "id": "s2p1_m2",
+      "subject": "matematicas",
+      "topic": "Propiedad distributiva",
+      "emoji": "✖️",
+      "q": "Según la propiedad distributiva, ¿a qué equivale 4 × (6 + 3)?",
+      "visual": "<span>4 × (6 + 3) = (4 × 6) + (4 × ?)</span>",
+      "options": ["4 × 6 + 3", "4 × 6 + 4 × 3", "4 + 6 × 3", "10 × 3"],
+      "answer": 1,
+      "hint": "El número de fuera (4) multiplica a los dos números de dentro del paréntesis.",
+      "explanation": "4 × (6 + 3) = (4 × 6) + (4 × 3) = 24 + 12 = 36."
+    },
+    {
+      "id": "s2p1_l1",
+      "subject": "lengua",
+      "topic": "Palabras esdrújulas",
+      "emoji": "✍️",
+      "q": "¿Cuál de estas palabras es esdrújula y lleva tilde siempre?",
+      "visual": "<span>Separa en sílabas y busca la sílaba tónica</span>",
+      "options": ["camión", "árbol", "pájaro", "reloj"],
+      "answer": 2,
+      "hint": "En las esdrújulas la sílaba fuerte es la antepenúltima (tercera empezando por el final).",
+      "explanation": "PÁ-ja-ro tiene la sílaba tónica en la antepenúltima sílaba, por eso es esdrújula y siempre lleva tilde."
+    },
+    {
+      "id": "s2p1_l2",
+      "subject": "lengua",
+      "topic": "Prefijos",
+      "emoji": "🧩",
+      "q": "¿Qué prefijo añadimos a «posible» para formar su contrario?",
+      "visual": "<span>___ + posible = lo contrario de posible</span>",
+      "options": ["re-", "im-", "sub-", "pre-"],
+      "answer": 1,
+      "hint": "Recuerda la regla: delante de p y b se escribe m.",
+      "explanation": "Añadiendo im- formamos «imposible», que significa lo contrario de posible."
+    },
+    {
+      "id": "s2p1_n1",
+      "subject": "naturales",
+      "topic": "Fotosíntesis",
+      "emoji": "🌱",
+      "q": "¿Qué necesitan las plantas para realizar la fotosíntesis y fabricar su alimento?",
+      "visual": "<span>☀️ + 💧 + aire + sales minerales</span>",
+      "options": ["Solo tierra y sombra", "Agua, sales minerales, dióxido de carbono y luz del sol", "Solo agua por la noche", "Oxígeno y fruta"],
+      "answer": 1,
+      "hint": "Piensa en lo que absorben por las raíces y lo que reciben en las hojas durante el día.",
+      "explanation": "Las plantas usan agua, sales minerales, dióxido de carbono y luz solar para hacer la fotosíntesis."
+    },
+    {
+      "id": "s2p1_n2",
+      "subject": "naturales",
+      "topic": "Vertebrados",
+      "emoji": "🐸",
+      "q": "¿A qué grupo de vertebrados pertenecen las ranas y las salamandras?",
+      "visual": "<span>Nacen en el agua y sufren metamorfosis</span>",
+      "options": ["Reptiles", "Anfibios", "Mamíferos", "Peces"],
+      "answer": 1,
+      "hint": "Tienen la piel desnuda y húmeda, y viven entre el agua y la tierra.",
+      "explanation": "Las ranas y salamandras son anfibios: tienen piel húmeda sin escamas y pasan por metamorfosis."
+    },
+    {
+      "id": "s2p1_s1",
+      "subject": "sociales",
+      "topic": "Castilla y León · Provincias",
+      "emoji": "🏰",
+      "q": "¿Cuántas provincias forman la Comunidad Autónoma de Castilla y León?",
+      "visual": "<span>Ávila, Burgos, León, Palencia, Salamanca, Segovia, Soria, Valladolid y Zamora</span>",
+      "options": ["7 provincias", "8 provincias", "9 provincias", "10 provincias"],
+      "answer": 2,
+      "hint": "Es la comunidad autónoma más extensa de España; cuenta los nombres en la caja.",
+      "explanation": "Castilla y León está formada por 9 provincias."
+    },
+    {
+      "id": "s2p1_s2",
+      "subject": "sociales",
+      "topic": "Ríos de Castilla y León",
+      "emoji": "🌊",
+      "q": "¿Cuál es el río principal que recorre casi toda Castilla y León de este a oeste?",
+      "visual": "<span>Nace en los Picos de Urbión (Soria) y desemboca en Oporto</span>",
+      "options": ["Río Ebro", "Río Duero", "Río Guadalquivir", "Río Tajo"],
+      "answer": 1,
+      "hint": "Sus afluentes más conocidos son el Pisuerga, el Esla y el Tormes.",
+      "explanation": "El río Duero nace en Soria y atraviesa Castilla y León hasta Portugal."
+    },
+    {
+      "id": "s2p1_en1",
+      "subject": "ingles",
+      "lang": "en-GB",
+      "topic": "Daily routines",
+      "emoji": "⏰",
+      "q": "Choose the correct sentence: «I ___ my teeth every morning.»",
+      "visual": "<span>🪥 Morning routine</span>",
+      "options": ["brush", "brushes", "brushing", "washed"],
+      "answer": 0,
+      "hint": "Con «I» (yo) en presente simple el verbo va en su forma base, sin -s.",
+      "explanation": "Se dice «I brush my teeth every morning» (me cepillo los dientes cada mañana)."
+    },
+    {
+      "id": "s2p1_en2",
+      "subject": "ingles",
+      "lang": "en-GB",
+      "topic": "Telling the time",
+      "emoji": "🕒",
+      "q": "What time is 7:30 in English?",
+      "visual": "<span style=\"font-size:24px;\">🕢 07:30</span>",
+      "options": ["Seven o'clock", "Half past seven", "Quarter past seven", "Quarter to seven"],
+      "answer": 1,
+      "hint": "«Y media» en inglés se dice «half past...».",
+      "explanation": "7:30 se dice «half past seven» (media hora después de las siete)."
+    }
+  ]
+}
