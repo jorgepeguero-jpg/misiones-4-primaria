@@ -737,7 +737,7 @@
 
       document.getElementById('top-stars').textContent = state.stars;
       const isLast = currentIdx === activeQueue.length - 1;
-      const isBreakPoint = activeMode === 'subject' && currentIdx === 3 && activeQueue.length > 4;
+      const isBreakPoint = activeMode === 'subject' && ((currentIdx + 1) % 4 === 0) && !isLast;
       document.getElementById('btn-next-q').textContent = isLast ? 'Ver resultado 🏆' : isBreakPoint ? 'Pausa activa 🏃' : 'Siguiente reto →';
       saveState();
 
@@ -752,7 +752,7 @@
     }
 
     function goNextQuestion() {
-      const isBreakPoint = activeMode === 'subject' && currentIdx === 3 && activeQueue.length > 4;
+      const isBreakPoint = activeMode === 'subject' && ((currentIdx + 1) % 4 === 0) && currentIdx < activeQueue.length - 1;
       currentIdx++;
       if (isBreakPoint && currentIdx < activeQueue.length) { openBreak('quiz'); return; }
       if (currentIdx >= activeQueue.length) showSummary(); else renderQuestion();

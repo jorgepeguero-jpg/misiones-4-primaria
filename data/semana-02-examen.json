@@ -1,0 +1,661 @@
+{
+  "id": "semana-02-examen",
+  "title": "Semana 2 · Examen semanal",
+  "subjects": [
+    {
+      "id": "matematicas",
+      "name": "Matemáticas",
+      "short": "Mates",
+      "emoji": "🧮",
+      "medal": "Campeón de Mates S2",
+      "desc": "Examen de 15 preguntas: 6 cifras, distributiva, divisiones, fracciones, medida y polígonos."
+    },
+    {
+      "id": "lengua",
+      "name": "Lengua Castellana",
+      "short": "Lengua",
+      "emoji": "📚",
+      "medal": "Campeón de Lengua S2",
+      "desc": "Examen de 15 preguntas: esdrújulas, prefijos, determinantes, verbos, b/v y lectura."
+    },
+    {
+      "id": "naturales",
+      "name": "Ciencias Naturales",
+      "short": "Naturales",
+      "emoji": "🌿",
+      "medal": "Campeón de Naturales S2",
+      "desc": "Examen de 15 preguntas: fotosíntesis, ecosistemas, cambios de estado, energía y respiración."
+    },
+    {
+      "id": "sociales",
+      "name": "Ciencias Sociales",
+      "short": "Sociales",
+      "emoji": "🗺️",
+      "medal": "Campeón de Sociales S2",
+      "desc": "Examen de 15 preguntas: Castilla y León (relieve, Duero, clima, Atapuerca y Segovia)."
+    },
+    {
+      "id": "ingles",
+      "name": "Inglés",
+      "short": "Inglés",
+      "emoji": "🇬🇧",
+      "medal": "English Champion S2",
+      "desc": "15-question exam: daily routines, time, prepositions, likes, there is/are and can/can't."
+    }
+  ],
+  "breaks": [
+    { "emoji": "⭐", "text": "Haz 10 saltos de estrella tocando el cielo con las manos." },
+    { "emoji": "🐧", "text": "Camina como un pingüino hasta la puerta y vuelve sonriendo." },
+    { "emoji": "🌬️", "text": "Inhala hondo 4 segundos, aguanta 2 y suelta el aire como un dragón (3 veces)." },
+    { "emoji": "🐸", "text": "Da 5 saltitos de rana suaves en el mismo sitio." },
+    { "emoji": "🤸", "text": "Estira los brazos hacia arriba, luego a la izquierda y luego a la derecha." },
+    { "emoji": "🦩", "text": "Mantén el equilibrio sobre un pie 10 segundos… ¡y cambia al otro!" },
+    { "emoji": "💧", "text": "Relaja los hombros y bebe un sorbito de agua fresca." }
+  ],
+  "questions": [
+    {
+      "id": "s2ex_m01", "subject": "matematicas", "topic": "Números de 6 cifras", "emoji": "🔢",
+      "q": "¿Cómo se escribe con cifras «quinientos veinte mil ocho»?",
+      "visual": "<span>500.000 + 20.000 + 8 = ?</span>",
+      "options": ["520.080", "520.008", "502.008", "52.008"], "answer": 1,
+      "hint": "No hay unidades de millar, ni centenas, ni decenas.",
+      "explanation": "Quinientos veinte mil (520.000) más ocho (8) es 520.008."
+    },
+    {
+      "id": "s2ex_m02", "subject": "matematicas", "topic": "Descomposición", "emoji": "🧩",
+      "q": "¿A qué número corresponde 4 CM + 6 DM + 3 C + 5 U?",
+      "visual": "<span>400.000 + 60.000 + 300 + 5</span>",
+      "options": ["463.050", "460.305", "406.305", "46.305"], "answer": 1,
+      "hint": "Coloca un 0 en las UM y otro 0 en las D.",
+      "explanation": "400.000 + 60.000 + 300 + 5 = 460.305."
+    },
+    {
+      "id": "s2ex_m03", "subject": "matematicas", "topic": "Propiedad distributiva", "emoji": "✖️",
+      "q": "Calcula usando la propiedad distributiva: 5 × (8 + 2) =",
+      "visual": "<span>(5 × 8) + (5 × 2) = ?</span>",
+      "options": ["42", "50", "45", "60"], "answer": 1,
+      "hint": "5 × 8 = 40 y 5 × 2 = 10.",
+      "explanation": "40 + 10 = 50 (igual que 5 × 10 = 50)."
+    },
+    {
+      "id": "s2ex_m04", "subject": "matematicas", "topic": "Multiplicación por 2 cifras", "emoji": "📦",
+      "q": "Un camión lleva 14 cajas con 20 botellas cada una. ¿Cuántas botellas lleva en total?",
+      "visual": "<span>14 × 20 = ?</span>",
+      "options": ["140", "240", "280", "320"], "answer": 2,
+      "hint": "Multiplica 14 × 2 = 28 y añade un cero.",
+      "explanation": "14 × 20 = 280 botellas."
+    },
+    {
+      "id": "s2ex_m05", "subject": "matematicas", "topic": "División exacta", "emoji": "📚",
+      "q": "Se reparten 84 cromos entre 4 amigos en partes iguales. ¿Cuántos cromos recibe cada uno?",
+      "visual": "<span>84 ÷ 4 = ?</span>",
+      "options": ["19", "21", "22", "24"], "answer": 1,
+      "hint": "80 ÷ 4 = 20 y 4 ÷ 4 = 1.",
+      "explanation": "84 ÷ 4 = 21 cromos cada amigo."
+    },
+    {
+      "id": "s2ex_m06", "subject": "matematicas", "topic": "Prueba de la división", "emoji": "✅",
+      "q": "En una división el divisor es 5, el cociente es 9 y el resto es 2. ¿Cuál es el dividendo?",
+      "visual": "<span>Dividendo = (divisor × cociente) + resto</span>",
+      "options": ["45", "47", "52", "43"], "answer": 1,
+      "hint": "Multiplica 5 × 9 y luego suma 2.",
+      "explanation": "5 × 9 = 45, y 45 + 2 = 47."
+    },
+    {
+      "id": "s2ex_m07", "subject": "matematicas", "topic": "Comparar fracciones", "emoji": "🍰",
+      "q": "¿Qué fracción es MENOR: 2/9 o 7/9?",
+      "visual": "<span>2/9  ⬜  7/9</span>",
+      "options": ["2/9 es menor", "7/9 es menor", "Son iguales", "No se sabe"], "answer": 0,
+      "hint": "Con el mismo denominador, es menor la que tiene el número de arriba más pequeño.",
+      "explanation": "2/9 es menor que 7/9."
+    },
+    {
+      "id": "s2ex_m08", "subject": "matematicas", "topic": "Resta de fracciones", "emoji": "🍫",
+      "q": "Tenías 7/8 de una tableta de chocolate y te comes 3/8. ¿Cuánto queda?",
+      "visual": "<span>7/8 − 3/8 = ?</span>",
+      "options": ["4/8", "4/0", "10/8", "3/8"], "answer": 0,
+      "hint": "Resta los numeradores (7 − 3) y mantén el 8 abajo.",
+      "explanation": "7/8 − 3/8 = 4/8 (la mitad de la tableta)."
+    },
+    {
+      "id": "s2ex_m09", "subject": "matematicas", "topic": "Fracción igual a la unidad", "emoji": "🍕",
+      "q": "¿Cuál de estas fracciones equivale exactamente a 1 unidad completa?",
+      "visual": "<span>Numerador = Denominador</span>",
+      "options": ["3/4", "6/6", "1/6", "5/6"], "answer": 1,
+      "hint": "Si partes una pizza en 6 trozos y coges los 6, tienes la pizza entera.",
+      "explanation": "6/6 equivale a 1 unidad completa."
+    },
+    {
+      "id": "s2ex_m10", "subject": "matematicas", "topic": "Unidades de longitud", "emoji": "📏",
+      "q": "¿Cuántos centímetros mide una cuerda de 3 metros y 45 centímetros?",
+      "visual": "<span>1 m = 100 cm → 3 m + 45 cm = ?</span>",
+      "options": ["345 cm", "3.045 cm", "75 cm", "3.450 cm"], "answer": 0,
+      "hint": "3 metros son 300 cm.",
+      "explanation": "300 cm + 45 cm = 345 cm."
+    },
+    {
+      "id": "s2ex_m11", "subject": "matematicas", "topic": "Unidades de masa", "emoji": "⚖️",
+      "q": "¿Cuántos gramos hay en 1 kilogramo y medio (1,5 kg)?",
+      "visual": "<span>1 kg = 1.000 g · medio kilo = 500 g</span>",
+      "options": ["1.050 g", "1.500 g", "150 g", "2.000 g"], "answer": 1,
+      "hint": "Suma 1.000 + 500.",
+      "explanation": "1.000 g + 500 g = 1.500 gramos."
+    },
+    {
+      "id": "s2ex_m12", "subject": "matematicas", "topic": "Unidades de capacidad", "emoji": "🧃",
+      "q": "¿Cuántos vasos de cuarto de litro (250 ml) necesitas para llenar una botella de 1 litro?",
+      "visual": "<span>1 litro = 1.000 ml</span>",
+      "options": ["2 vasos", "3 vasos", "4 vasos", "5 vasos"], "answer": 2,
+      "hint": "Un «cuarto» significa una de cuatro partes iguales.",
+      "explanation": "4 × 250 ml = 1.000 ml = 1 litro."
+    },
+    {
+      "id": "s2ex_m13", "subject": "matematicas", "topic": "Polígonos", "emoji": "⬟",
+      "q": "¿Cuántos lados tiene un pentágono?",
+      "visual": "<span>Penta = ?</span>",
+      "options": ["4 lados", "5 lados", "6 lados", "8 lados"], "answer": 1,
+      "hint": "Tiene uno menos que el hexágono (6).",
+      "explanation": "Un pentágono es un polígono de 5 lados."
+    },
+    {
+      "id": "s2ex_m14", "subject": "matematicas", "topic": "Cuadriláteros", "emoji": "🟦",
+      "q": "¿Qué cuadrilátero tiene 4 ángulos rectos y 4 lados iguales?",
+      "visual": "<span>🟦 4 lados iguales y 4 ángulos de 90°</span>",
+      "options": ["Triángulo", "Cuadrado", "Pentágono", "Círculo"], "answer": 1,
+      "hint": "Sus cuatro lados miden exactamente lo mismo.",
+      "explanation": "El cuadrado tiene los 4 lados iguales y los 4 ángulos rectos."
+    },
+    {
+      "id": "s2ex_m15", "subject": "matematicas", "topic": "Cálculo con euros", "emoji": "💶",
+      "q": "Un libro cuesta 12,40 € y pagas con un billete de 20 €. ¿Cuánto te devuelven?",
+      "visual": "<span>20,00 € − 12,40 € = ?</span>",
+      "options": ["7,40 €", "7,60 €", "8,60 €", "8,40 €"], "answer": 1,
+      "hint": "De 12,40 € a 13,00 € van 0,60 €, y de 13 € a 20 € van 7 €.",
+      "explanation": "20,00 € − 12,40 € = 7,60 €."
+    },
+
+    {
+      "id": "s2ex_l01", "subject": "lengua", "topic": "Palabras esdrújulas", "emoji": "✍️",
+      "q": "¿Cuál de estas palabras es ESDRÚJULA?",
+      "visual": "<span>Sílaba tónica en la antepenúltima sílaba</span>",
+      "options": ["corazón", "teléfono", "cárcel", "pared"], "answer": 1,
+      "hint": "Te-LÉ-fo-no lleva tilde en la antepenúltima sílaba.",
+      "explanation": "«Teléfono» es esdrújula y siempre lleva tilde."
+    },
+    {
+      "id": "s2ex_l02", "subject": "lengua", "topic": "Diptongos", "emoji": "🔤",
+      "q": "¿En cuál de estas palabras hay un diptongo (dos vocales juntas en la misma sílaba)?",
+      "visual": "<span>Ejemplo: ciu-dad, tie-rra, ai-re</span>",
+      "options": ["casa", "aire", "sol", "flor"], "answer": 1,
+      "hint": "Busca dos vocales pegadas que se pronuncian en un solo golpe de voz.",
+      "explanation": "«Ai-re» tiene el diptongo «ai» en la misma sílaba."
+    },
+    {
+      "id": "s2ex_l03", "subject": "lengua", "topic": "Prefijos", "emoji": "🧩",
+      "q": "¿Qué significa el prefijo «re-» en palabras como «releer» o «rehacer»?",
+      "visual": "<span>re- + leer = releer</span>",
+      "options": ["Hacer algo por primera vez", "Volver a hacer algo", "No hacer nada", "Hacer algo muy despacio"], "answer": 1,
+      "hint": "Cuando relees un cuento, lo lees otra vez.",
+      "explanation": "El prefijo «re-» indica repetición (volver a hacer algo)."
+    },
+    {
+      "id": "s2ex_l04", "subject": "lengua", "topic": "Sufijos", "emoji": "🥖",
+      "q": "¿Qué palabra se forma añadiendo el sufijo «-ero» a «pan» para nombrar un oficio?",
+      "visual": "<span>pan + -ero = ?</span>",
+      "options": ["panadería", "panadero", "panecillo", "empanar"], "answer": 1,
+      "hint": "Es la persona que hace y vende el pan.",
+      "explanation": "«Panadero» se forma con sufijo de oficio a partir de «pan»."
+    },
+    {
+      "id": "s2ex_l05", "subject": "lengua", "topic": "Determinantes artículos", "emoji": "📌",
+      "q": "En «Las nubes cubren el cielo», ¿cuáles son los artículos determinados?",
+      "visual": "<span>el, la, los, las</span>",
+      "options": ["nubes y cielo", "Las y el", "cubren", "nubes y cubren"], "answer": 1,
+      "hint": "Son las palabras cortas que van justo delante de los sustantivos.",
+      "explanation": "«Las» y «el» son artículos determinados."
+    },
+    {
+      "id": "s2ex_l06", "subject": "lengua", "topic": "Determinantes demostrativos", "emoji": "👉",
+      "q": "¿Qué determinante demostrativo indica CERCANÍA en «___ cuaderno es mío»?",
+      "visual": "<span>Cerca: este · Media distancia: ese · Lejos: aquel</span>",
+      "options": ["Aquel", "Este", "Ese", "Unos"], "answer": 1,
+      "hint": "Lo tienes justo en la mano.",
+      "explanation": "«Este» indica cercanía."
+    },
+    {
+      "id": "s2ex_l07", "subject": "lengua", "topic": "Determinantes posesivos", "emoji": "🎒",
+      "q": "En «Nuestra mochila es azul», ¿qué tipo de determinante es «nuestra»?",
+      "visual": "<span>Indica a quién pertenece algo</span>",
+      "options": ["Demostrativo", "Posesivo", "Numeral", "Artículo"], "answer": 1,
+      "hint": "Indica posesión o pertenencia.",
+      "explanation": "«Nuestra» es un determinante posesivo."
+    },
+    {
+      "id": "s2ex_l08", "subject": "lengua", "topic": "Pronombres personales", "emoji": "🗣️",
+      "q": "¿Qué pronombre personal sustituye a «Marta y yo» en «Marta y yo vamos al parque»?",
+      "visual": "<span>Marta y yo = ?</span>",
+      "options": ["Ellos", "Vosotros", "Nosotros / Nosotras", "Tú"], "answer": 2,
+      "hint": "Como tú estás incluido («y yo»), es la 1.ª persona del plural.",
+      "explanation": "«Marta y yo» equivale a «nosotros» o «nosotras»."
+    },
+    {
+      "id": "s2ex_l09", "subject": "lengua", "topic": "Conjugaciones verbales", "emoji": "📘",
+      "q": "¿A qué conjugación pertenece el verbo «cantar»?",
+      "visual": "<span>1.ª: -ar · 2.ª: -er · 3.ª: -ir</span>",
+      "options": ["Primera conjugación (-ar)", "Segunda conjugación (-er)", "Tercera conjugación (-ir)", "No es un verbo"], "answer": 0,
+      "hint": "Fíjate en las dos últimas letras de «cantar».",
+      "explanation": "Los verbos terminados en -ar pertenecen a la primera conjugación."
+    },
+    {
+      "id": "s2ex_l10", "subject": "lengua", "topic": "Tiempos verbales", "emoji": "⏰",
+      "q": "¿En qué tiempo está el verbo de «Ahora estudio Matemáticas»?",
+      "visual": "<span>Ahora <strong>estudio</strong></span>",
+      "options": ["Pasado", "Presente", "Futuro", "Condicional"], "answer": 1,
+      "hint": "«Ahora» indica que está ocurriendo en este momento.",
+      "explanation": "«Estudio» está en tiempo presente."
+    },
+    {
+      "id": "s2ex_l11", "subject": "lengua", "topic": "Ortografía b y v", "emoji": "🐝",
+      "q": "¿Cuál de estas palabras con prefijo «bi-» está escrita CORRECTAMENTE?",
+      "visual": "<span>Los prefijos bi-, bis- (dos) se escriben con b</span>",
+      "options": ["vicicleta", "bicicleta", "visabuelo", "vicolor"], "answer": 1,
+      "hint": "Bicicleta tiene dos ruedas (bi-).",
+      "explanation": "«Bicicleta» se escribe con b."
+    },
+    {
+      "id": "s2ex_l12", "subject": "lengua", "topic": "Ortografía g y j", "emoji": "🦒",
+      "q": "¿Cuál de estas palabras terminadas en -aje está escrita CORRECTAMENTE?",
+      "visual": "<span>Todas las palabras acabadas en -aje se escriben con j</span>",
+      "options": ["viage", "garaje", "equipague", "paisage"], "answer": 1,
+      "hint": "Viaje, garaje, equipaje y paisaje llevan j.",
+      "explanation": "«Garaje» se escribe con j porque termina en -aje."
+    },
+    {
+      "id": "s2ex_l13", "subject": "lengua", "topic": "Familias de palabras", "emoji": "🌸",
+      "q": "¿Qué palabra NO pertenece a la familia de «flor»?",
+      "visual": "<span>floristería · florecer · florero · ?</span>",
+      "options": ["florero", "florecer", "flotador", "floristería"], "answer": 2,
+      "hint": "Una de ellas viene de «flotar», no de «flor».",
+      "explanation": "«Flotador» viene de «flotar», no pertenece a la familia de «flor»."
+    },
+    {
+      "id": "s2ex_l14", "subject": "lengua", "topic": "Sujeto y predicado", "emoji": "🚂",
+      "q": "En la oración «El tren rápido llegó a la estación», ¿cuál es el SUJETO?",
+      "visual": "<span>¿Quién llegó a la estación?</span>",
+      "options": ["llegó a la estación", "El tren rápido", "a la estación", "llegó"], "answer": 1,
+      "hint": "Pregunta «¿quién llegó?» al verbo.",
+      "explanation": "«El tren rápido» es el sujeto porque realiza la acción del verbo."
+    },
+    {
+      "id": "s2ex_l15", "subject": "lengua", "topic": "Comprensión lectora", "emoji": "📖",
+      "q": "«Antes de salir de excursión, Pablo revisó su mochila: metió agua, gorra y bocadillo, pero olvidó la brújula en casa». ¿Qué olvidó Pablo?",
+      "visual": "<span>🎒 💧 🧢 🥪 · ❌ ?</span>",
+      "options": ["El agua", "La gorra", "La brújula", "El bocadillo"], "answer": 2,
+      "hint": "Mira la última parte de la frase.",
+      "explanation": "El texto indica claramente que olvidó la brújula en casa."
+    },
+
+    {
+      "id": "s2ex_n01", "subject": "naturales", "topic": "Fotosíntesis", "emoji": "🌱",
+      "q": "¿En qué parte de la planta se realiza principalmente la fotosíntesis?",
+      "visual": "<span>☀️ Captan la luz del Sol</span>",
+      "options": ["En las raíces", "En las hojas", "En las semillas", "En la corteza"], "answer": 1,
+      "hint": "Son verdes gracias a la clorofila.",
+      "explanation": "La fotosíntesis ocurre principalmente en las hojas."
+    },
+    {
+      "id": "s2ex_n02", "subject": "naturales", "topic": "Fotosíntesis y oxígeno", "emoji": "🌬️",
+      "q": "¿Qué gas vital para los animales liberan las plantas durante la fotosíntesis?",
+      "visual": "<span>🌿 → aire limpio que respiramos</span>",
+      "options": ["Oxígeno", "Humo", "Gasolina", "Helio"], "answer": 0,
+      "hint": "Es el gas que necesitamos al respirar.",
+      "explanation": "Durante la fotosíntesis las plantas liberan oxígeno al aire."
+    },
+    {
+      "id": "s2ex_n03", "subject": "naturales", "topic": "Vertebrados · Anfibios", "emoji": "🐸",
+      "q": "¿Cómo se llama el proceso de cambio por el que un renacuajo se convierte en rana?",
+      "visual": "<span>Renacuajo (agua) → 🐸 Rana</span>",
+      "options": ["Fotosíntesis", "Metamorfosis", "Evaporación", "Digestión"], "answer": 1,
+      "hint": "Es el mismo nombre que usa la oruga para hacerse mariposa.",
+      "explanation": "Los anfibios pasan por una metamorfosis al crecer."
+    },
+    {
+      "id": "s2ex_n04", "subject": "naturales", "topic": "Reptiles", "emoji": "🦎",
+      "q": "¿De qué está cubierto el cuerpo de los reptiles (como lagartijas y serpientes)?",
+      "visual": "<span>🦎 🐍 🐢</span>",
+      "options": ["De plumas", "De escamas duras", "De pelo", "De piel desnuda y húmeda"], "answer": 1,
+      "hint": "Les protege del sol y evita que pierdan agua.",
+      "explanation": "Los reptiles tienen el cuerpo cubierto de escamas impermeables."
+    },
+    {
+      "id": "s2ex_n05", "subject": "naturales", "topic": "Ecosistemas", "emoji": "🌲",
+      "q": "¿Qué dos grandes elementos forman cualquier ecosistema?",
+      "visual": "<span>Seres vivos + medio físico (agua, suelo, clima)</span>",
+      "options": ["Solo los árboles", "Los seres vivos y el medio físico donde viven", "Solo las rocas", "Solo los animales"], "answer": 1,
+      "hint": "Incluye tanto lo que tiene vida como el lugar y el clima.",
+      "explanation": "Un ecosistema está formado por los seres vivos y el medio físico en el que habitan y se relacionan."
+    },
+    {
+      "id": "s2ex_n06", "subject": "naturales", "topic": "Cadenas alimentarias", "emoji": "🐇",
+      "q": "En «Hierba → Conejo → Águila», ¿qué tipo de consumidor es el conejo?",
+      "visual": "<span>🌿 → 🐇 (come plantas) → 🦅</span>",
+      "options": ["Productor", "Consumidor primario (herbívoro)", "Consumidor terciario", "Descomponedor"], "answer": 1,
+      "hint": "Come directamente plantas (productores).",
+      "explanation": "El conejo es un consumidor primario porque se alimenta de plantas."
+    },
+    {
+      "id": "s2ex_n07", "subject": "naturales", "topic": "Descomponedores", "emoji": "🍄",
+      "q": "¿Qué seres vivos transforman los restos de hojas y animales muertos en nutrientes para el suelo?",
+      "visual": "<span>🍄 Hongos y bacterias</span>",
+      "options": ["Los descomponedores", "Los carnívoros", "Los peces", "Las aves"], "answer": 0,
+      "hint": "Descomponen los restos orgánicos.",
+      "explanation": "Los hongos y bacterias son descomponedores esenciales para reciclar nutrientes."
+    },
+    {
+      "id": "s2ex_n08", "subject": "naturales", "topic": "Cambios de estado", "emoji": "💨",
+      "q": "Cuando el agua líquida de un charco se calienta con el Sol y pasa a gas, ¿cómo se llama?",
+      "visual": "<span>💧 Líquido → 💨 Gas</span>",
+      "options": ["Fusión", "Solidificación", "Evaporación", "Congelación"], "answer": 2,
+      "hint": "Se convierte en «vapor».",
+      "explanation": "El paso de líquido a gas se llama evaporación."
+    },
+    {
+      "id": "s2ex_n09", "subject": "naturales", "topic": "Cambios de estado", "emoji": "❄️",
+      "q": "Cuando metes agua líquida en el congelador y se convierte en hielo sólido, ocurre la...",
+      "visual": "<span>💧 Líquido → 🧊 Sólido</span>",
+      "options": ["Solidificación", "Evaporación", "Fusión", "Combustión"], "answer": 0,
+      "hint": "Pasa a estado «sólido».",
+      "explanation": "El paso de líquido a sólido se llama solidificación."
+    },
+    {
+      "id": "s2ex_n10", "subject": "naturales", "topic": "Propiedades de la materia", "emoji": "⚖️",
+      "q": "¿Qué instrumento usamos para medir la MASA de un objeto (en gramos o kilogramos)?",
+      "visual": "<span>⚖️ gramos / kilogramos</span>",
+      "options": ["Termómetro", "Balanza o báscula", "Regla", "Brújula"], "answer": 1,
+      "hint": "La usas en la frutería para pesar manzanas.",
+      "explanation": "La balanza o báscula mide la masa de los cuerpos."
+    },
+    {
+      "id": "s2ex_n11", "subject": "naturales", "topic": "Energías renovables", "emoji": "💧",
+      "q": "¿Cómo se llama la energía renovable que se obtiene aprovechando la fuerza del agua de los ríos?",
+      "visual": "<span>Embalses y presas → ⚡</span>",
+      "options": ["Energía hidráulica", "Energía petrolera", "Energía de carbón", "Energía nuclear"], "answer": 0,
+      "hint": "«Hidro-» significa agua.",
+      "explanation": "La energía hidráulica aprovecha la fuerza del agua en movimiento."
+    },
+    {
+      "id": "s2ex_n12", "subject": "naturales", "topic": "Energías no renovables", "emoji": "⛽",
+      "q": "¿Cuál de estas fuentes de energía es NO RENOVABLE (se puede agotar y contamina más)?",
+      "visual": "<span>Combustibles fósiles</span>",
+      "options": ["Sol", "Viento", "Petróleo", "Agua de los ríos"], "answer": 2,
+      "hint": "De él se saca la gasolina y el plástico.",
+      "explanation": "El petróleo, el carbón y el gas natural son energías no renovables."
+    },
+    {
+      "id": "s2ex_n13", "subject": "naturales", "topic": "Aparato respiratorio", "emoji": "🫁",
+      "q": "¿Cómo se llama el movimiento de tomar aire hacia los pulmones?",
+      "visual": "<span>Aire entra → 🫁</span>",
+      "options": ["Inspiración", "Espiración", "Digestión", "Circulación"], "answer": 0,
+      "hint": "Inspirar = meter aire; espirar = soltar aire.",
+      "explanation": "Al inspirar entra aire rico en oxígeno a los pulmones."
+    },
+    {
+      "id": "s2ex_n14", "subject": "naturales", "topic": "Aparato locomotor", "emoji": "🦴",
+      "q": "¿Qué dos sistemas trabajan juntos para que podamos movernos?",
+      "visual": "<span>🦴 + 💪</span>",
+      "options": ["Huesos (esqueleto) y músculos", "Solo la piel", "Solo el estómago", "Solo los pulmones"], "answer": 0,
+      "hint": "Los músculos tiran de los huesos para producir movimiento.",
+      "explanation": "El esqueleto y los músculos forman el aparato locomotor."
+    },
+    {
+      "id": "s2ex_n15", "subject": "naturales", "topic": "Cuidado del medio ambiente", "emoji": "🌍",
+      "q": "¿Qué significa la regla de las 3R para cuidar el planeta?",
+      "visual": "<span>♻️ 3R</span>",
+      "options": ["Correr, reír y descansar", "Reducir, Reutilizar y Reciclar", "Romper, regalar y recoger", "Regar, recortar y repasar"], "answer": 1,
+      "hint": "Son tres acciones que empiezan por R para generar menos basura.",
+      "explanation": "Las 3R son Reducir, Reutilizar y Reciclar."
+    },
+
+    {
+      "id": "s2ex_s01", "subject": "sociales", "topic": "Castilla y León · Extensión", "emoji": "🗺️",
+      "q": "Castilla y León es famosa por ser...",
+      "visual": "<span>9 provincias en la Submeseta Norte</span>",
+      "options": ["La comunidad autónoma más pequeña de España", "La comunidad autónoma más extensa de España", "Una isla del Mediterráneo", "Un país independiente"], "answer": 1,
+      "hint": "Ocupa casi toda la mitad norte interior de la península.",
+      "explanation": "Castilla y León es la comunidad autónoma con mayor superficie de España."
+    },
+    {
+      "id": "s2ex_s02", "subject": "sociales", "topic": "Provincias de CyL", "emoji": "📍",
+      "q": "¿Cuál de estos grupos contiene SOLO provincias de Castilla y León?",
+      "visual": "<span>Revisa las 9 provincias de CyL</span>",
+      "options": ["Burgos, León y Soria", "Burgos, Bilbao y Santander", "Ávila, Toledo y Madrid", "Segovia, Huesca y Lugo"], "answer": 0,
+      "hint": "Las tres están dentro de Castilla y León.",
+      "explanation": "Burgos, León y Soria son tres de las nueve provincias de Castilla y León."
+    },
+    {
+      "id": "s2ex_s03", "subject": "sociales", "topic": "Relieve de CyL", "emoji": "⛰️",
+      "q": "¿Qué nombre recibe la gran llanura elevada del centro de Castilla y León?",
+      "visual": "<span>Rodeada por montañas en casi todos sus lados</span>",
+      "options": ["Submeseta Norte", "Depresión del Guadalquivir", "Archipiélago Canario", "Delta del Ebro"], "answer": 0,
+      "hint": "Forma la mitad norte de la Meseta Central.",
+      "explanation": "Castilla y León se asienta sobre la Submeseta Norte."
+    },
+    {
+      "id": "s2ex_s04", "subject": "sociales", "topic": "Montañas de CyL", "emoji": "🏔️",
+      "q": "¿Qué sistema montañoso limita Castilla y León por el ESTE (Burgos y Soria)?",
+      "visual": "<span>➡️ Este de Castilla y León (Picos de Urbión, Moncayo)</span>",
+      "options": ["Sistema Ibérico", "Montes de León", "Sierra Morena", "Pirineos"], "answer": 0,
+      "hint": "En él están los Picos de Urbión, donde nace el Duero.",
+      "explanation": "El Sistema Ibérico cierra Castilla y León por el este."
+    },
+    {
+      "id": "s2ex_s05", "subject": "sociales", "topic": "Montañas de CyL", "emoji": "🏔️",
+      "q": "¿En qué provincia de Castilla y León están los Montes de León y parte de los Picos de Europa?",
+      "visual": "<span>Noroeste de Castilla y León</span>",
+      "options": ["León", "Soria", "Segovia", "Ávila"], "answer": 0,
+      "hint": "Su propio nombre aparece en «Montes de ...».",
+      "explanation": "Los Montes de León y parte de los Picos de Europa se encuentran en la provincia de León."
+    },
+    {
+      "id": "s2ex_s06", "subject": "sociales", "topic": "Río Duero", "emoji": "🌊",
+      "q": "¿En qué provincia de Castilla y León nace el río Duero?",
+      "visual": "<span>Nace en los Picos de Urbión</span>",
+      "options": ["Soria", "Salamanca", "León", "Ávila"], "answer": 0,
+      "hint": "Es la provincia más oriental de Castilla y León.",
+      "explanation": "El río Duero nace en los Picos de Urbión, en Soria."
+    },
+    {
+      "id": "s2ex_s07", "subject": "sociales", "topic": "Afluentes del Duero", "emoji": "🏞️",
+      "q": "¿Qué afluente del Duero pasa por la ciudad de Salamanca?",
+      "visual": "<span>Puente Romano de Salamanca</span>",
+      "options": ["Río Tormes", "Río Ebro", "Río Guadalquivir", "Río Segura"], "answer": 0,
+      "hint": "También da nombre al libro «El Lazarillo de Tormes».",
+      "explanation": "El río Tormes pasa por Salamanca y desemboca en el Duero."
+    },
+    {
+      "id": "s2ex_s08", "subject": "sociales", "topic": "Clima de CyL", "emoji": "❄️",
+      "q": "¿Por qué los inviernos son fríos y los veranos calurosos en Castilla y León?",
+      "visual": "<span>Clima mediterráneo de interior</span>",
+      "options": ["Porque está rodeada de mar", "Porque está en el interior, lejos del mar y a bastante altitud", "Porque está en el Ecuador", "Porque no tiene montañas"], "answer": 1,
+      "hint": "El mar suaviza las temperaturas; al estar lejos, hay más contraste.",
+      "explanation": "La altitud y la distancia al mar producen inviernos fríos y veranos calurosos."
+    },
+    {
+      "id": "s2ex_s09", "subject": "sociales", "topic": "Clima de montaña", "emoji": "🏔️",
+      "q": "¿Qué clima encontramos en las zonas más altas de la Cordillera Cantábrica o la Sierra de Gredos?",
+      "visual": "<span>❄️ Nieve frecuente en invierno</span>",
+      "options": ["Clima de montaña", "Clima subtropical", "Clima desértico", "Clima ecuatorial"], "answer": 0,
+      "hint": "En las cumbres altas hace frío y nieva en invierno.",
+      "explanation": "En las cumbres elevadas de Castilla y León predomina el clima de montaña."
+    },
+    {
+      "id": "s2ex_s10", "subject": "sociales", "topic": "Prehistoria en CyL", "emoji": "🦴",
+      "q": "¿En qué provincia se encuentran los yacimientos prehistóricos de Atapuerca?",
+      "visual": "<span>Restos humanos más antiguos de Europa Occidental</span>",
+      "options": ["Burgos", "Zamora", "Segovia", "Palencia"], "answer": 0,
+      "hint": "En esa ciudad también está el Museo de la Evolución Humana.",
+      "explanation": "La Sierra de Atapuerca está en la provincia de Burgos."
+    },
+    {
+      "id": "s2ex_s11", "subject": "sociales", "topic": "Edad Antigua en CyL", "emoji": "🏛️",
+      "q": "¿Qué pueblo construyó el Acueducto de Segovia hace casi 2.000 años?",
+      "visual": "<span>Grandes arcos de granito sin argamasa</span>",
+      "options": ["Los romanos", "Los vikingos", "Los egipcios", "Los incas"], "answer": 0,
+      "hint": "También construyeron calzadas, puentes y teatros en Hispania.",
+      "explanation": "El Acueducto de Segovia fue construido por los romanos."
+    },
+    {
+      "id": "s2ex_s12", "subject": "sociales", "topic": "Edad Antigua en CyL", "emoji": "🛡️",
+      "q": "¿Qué famosa ciudad celtíbera de Soria resistió heroicamente a los romanos?",
+      "visual": "<span>Yacimiento arqueológico cerca de Soria</span>",
+      "options": ["Numancia", "Cartagena", "Tarraco", "Emerita Augusta"], "answer": 0,
+      "hint": "Empieza por N.",
+      "explanation": "Numancia (Soria) es célebre por su resistencia frente al ejército romano."
+    },
+    {
+      "id": "s2ex_s13", "subject": "sociales", "topic": "Patrimonio de CyL", "emoji": "⛏️",
+      "q": "¿Qué espectacular paisaje rojizo de León fue una mina de oro romana y es Patrimonio de la Humanidad?",
+      "visual": "<span>En la comarca de El Bierzo (León)</span>",
+      "options": ["Las Médulas", "El Teide", "La Alhambra", "El Retiro"], "answer": 0,
+      "hint": "Empieza por «Las M...».",
+      "explanation": "Las Médulas (León) fueron la mayor mina de oro a cielo abierto del Imperio romano."
+    },
+    {
+      "id": "s2ex_s14", "subject": "sociales", "topic": "Instituciones de CyL", "emoji": "🏛️",
+      "q": "¿Cómo se llama el gobierno de la Comunidad Autónoma de Castilla y León?",
+      "visual": "<span>Dirige la sanidad, la educación y los servicios de CyL</span>",
+      "options": ["La Junta de Castilla y León", "El Ayuntamiento de Madrid", "El Senado europeo", "La Casa Real"], "answer": 0,
+      "hint": "Empieza por «La Junta de...».",
+      "explanation": "El gobierno autonómico se llama Junta de Castilla y León, y su parlamento son las Cortes de Castilla y León."
+    },
+    {
+      "id": "s2ex_s15", "subject": "sociales", "topic": "Sectores económicos", "emoji": "🌾",
+      "q": "El cultivo de cereales (trigo, cebada) y la ganadería en Castilla y León pertenecen al...",
+      "visual": "<span>🌾 Agricultura y 🐑 Ganadería</span>",
+      "options": ["Sector primario", "Sector secundario", "Sector terciario", "Sector espacial"], "answer": 0,
+      "hint": "Es el sector que obtiene productos directamente de la naturaleza.",
+      "explanation": "La agricultura y la ganadería pertenecen al sector primario."
+    },
+
+    {
+      "id": "s2ex_en01", "subject": "ingles", "lang": "en-GB", "topic": "Daily routines", "emoji": "🛏️",
+      "q": "What do you do first in the morning?",
+      "visual": "<span>☀️ 7:00 AM</span>",
+      "options": ["I go to bed", "I wake up", "I have dinner", "I go home"], "answer": 1,
+      "hint": "«Despertarse» en inglés.",
+      "explanation": "«I wake up» significa «me despierto»."
+    },
+    {
+      "id": "s2ex_en02", "subject": "ingles", "lang": "en-GB", "topic": "Daily routines (3rd person)", "emoji": "🚌",
+      "q": "Complete: «Tom ___ to school by bus every day.»",
+      "visual": "<span>He / She / It → verb + -s / -es</span>",
+      "options": ["go", "goes", "going", "is go"], "answer": 1,
+      "hint": "Con «Tom» (he) añadimos -es a «go».",
+      "explanation": "En 3.ª persona singular se dice «Tom goes to school»."
+    },
+    {
+      "id": "s2ex_en03", "subject": "ingles", "lang": "en-GB", "topic": "Telling the time", "emoji": "🕘",
+      "q": "What time is 9:00 in English?",
+      "visual": "<span>🕘 09:00</span>",
+      "options": ["Nine o'clock", "Half past nine", "Quarter past nine", "Quarter to nine"], "answer": 0,
+      "hint": "«En punto» se dice «o'clock».",
+      "explanation": "9:00 es «nine o'clock»."
+    },
+    {
+      "id": "s2ex_en04", "subject": "ingles", "lang": "en-GB", "topic": "Telling the time", "emoji": "🕒",
+      "q": "What time is 3:15 in English?",
+      "visual": "<span>🕒 03:15</span>",
+      "options": ["Half past three", "Quarter past three", "Quarter to three", "Three o'clock"], "answer": 1,
+      "hint": "«Y cuarto» es «quarter past».",
+      "explanation": "3:15 se dice «quarter past three»."
+    },
+    {
+      "id": "s2ex_en05", "subject": "ingles", "lang": "en-GB", "topic": "Prepositions of place", "emoji": "📦",
+      "q": "«The ball is ___ the box.» ¿Qué preposición significa «dentro de»?",
+      "visual": "<span>⚽ dentro de 📦</span>",
+      "options": ["in", "on", "under", "next to"], "answer": 0,
+      "hint": "Es una palabra muy cortita de dos letras.",
+      "explanation": "«In» significa dentro de."
+    },
+    {
+      "id": "s2ex_en06", "subject": "ingles", "lang": "en-GB", "topic": "Prepositions of place", "emoji": "📚",
+      "q": "«The book is ___ the desk.» ¿Qué preposición significa «encima de»?",
+      "visual": "<span>📖 encima de la mesa</span>",
+      "options": ["in", "on", "under", "behind"], "answer": 1,
+      "hint": "Encima tocando la superficie.",
+      "explanation": "«On» significa encima de."
+    },
+    {
+      "id": "s2ex_en07", "subject": "ingles", "lang": "en-GB", "topic": "Prepositions of place", "emoji": "🏠",
+      "q": "«The park is ___ the school.» ¿Qué significa «next to»?",
+      "visual": "<span>🏫 🌳</span>",
+      "options": ["Debajo de", "Al lado de", "Dentro de", "Encima de"], "answer": 1,
+      "hint": "Piensa en estar justo junto a algo.",
+      "explanation": "«Next to» significa «al lado de»."
+    },
+    {
+      "id": "s2ex_en08", "subject": "ingles", "lang": "en-GB", "topic": "Likes and dislikes", "emoji": "🍕",
+      "q": "Complete: «She ___ pizza, but she doesn't like fish.»",
+      "visual": "<span>She (3.ª persona) + like</span>",
+      "options": ["like", "likes", "liking", "is like"], "answer": 1,
+      "hint": "Con «she» añadimos una -s al verbo.",
+      "explanation": "Se dice «She likes pizza»."
+    },
+    {
+      "id": "s2ex_en09", "subject": "ingles", "lang": "en-GB", "topic": "Likes and dislikes", "emoji": "🥦",
+      "q": "Answer the question: «Do you like broccoli?» — «No, I ___.»",
+      "visual": "<span>Short negative answer</span>",
+      "options": ["do", "don't", "doesn't", "am not"], "answer": 1,
+      "hint": "Con «I» en negativa usamos «don't».",
+      "explanation": "La respuesta corta negativa es «No, I don't»."
+    },
+    {
+      "id": "s2ex_en10", "subject": "ingles", "lang": "en-GB", "topic": "There is / There are", "emoji": "🍎",
+      "q": "Complete: «___ an apple on the plate.»",
+      "visual": "<span>🍎 Singular (1 apple)</span>",
+      "options": ["There is", "There are", "They are", "There be"], "answer": 0,
+      "hint": "Para singular (una sola cosa) usamos «There is».",
+      "explanation": "Como es una manzana (singular), decimos «There is an apple»."
+    },
+    {
+      "id": "s2ex_en11", "subject": "ingles", "lang": "en-GB", "topic": "There is / There are", "emoji": "🪑",
+      "q": "Complete: «___ five chairs in the classroom.»",
+      "visual": "<span>🪑×5 Plural</span>",
+      "options": ["There is", "There are", "It is", "He is"], "answer": 1,
+      "hint": "Para plural usamos «There are».",
+      "explanation": "«There are five chairs in the classroom»."
+    },
+    {
+      "id": "s2ex_en12", "subject": "ingles", "lang": "en-GB", "topic": "Can / can't", "emoji": "🐦",
+      "q": "Choose the true sentence: «Birds ___ fly.»",
+      "visual": "<span>🐦 ✈️ ✅</span>",
+      "options": ["can", "can't", "is", "are"], "answer": 0,
+      "hint": "«Can» significa «pueden».",
+      "explanation": "«Birds can fly» (los pájaros pueden volar)."
+    },
+    {
+      "id": "s2ex_en13", "subject": "ingles", "lang": "en-GB", "topic": "Can / can't", "emoji": "🐟",
+      "q": "Choose the true sentence: «Fish ___ walk on land.»",
+      "visual": "<span>🐟 ❌</span>",
+      "options": ["can", "can't", "have", "do"], "answer": 1,
+      "hint": "Los peces NO pueden caminar en tierra.",
+      "explanation": "«Fish can't walk on land»."
+    },
+    {
+      "id": "s2ex_en14", "subject": "ingles", "lang": "en-GB", "topic": "Food vocabulary", "emoji": "🍳",
+      "q": "Which meal do we eat in the morning before school?",
+      "visual": "<span>☀️ 🥛 🍞</span>",
+      "options": ["Breakfast", "Lunch", "Dinner", "Midnight"], "answer": 0,
+      "hint": "Es «desayuno» en inglés.",
+      "explanation": "We eat breakfast in the morning."
+    },
+    {
+      "id": "s2ex_en15", "subject": "ingles", "lang": "en-GB", "topic": "Clothes", "emoji": "🧥",
+      "q": "What do you wear when it is very cold in winter?",
+      "visual": "<span>❄️ 🧥</span>",
+      "options": ["A swimsuit", "A coat and a scarf", "Shorts and sandals", "Sunglasses only"], "answer": 1,
+      "hint": "«Coat» = abrigo, «scarf» = bufanda.",
+      "explanation": "In winter we wear a coat and a scarf."
+    }
+  ]
+}

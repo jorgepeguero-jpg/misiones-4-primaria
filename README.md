@@ -53,13 +53,13 @@ Con esto, cada respuesta (y también un botón **Enviar ahora a Google Sheets** 
 ## 4. Estándar semanal y prompts para seguir alimentando pruebas en Antigravity
 
 - **Currículo de referencia:** Santillana 4.º de Primaria (adaptación de **Castilla y León**) + **Inglés** (nivel A1).
-- **Frecuencia estándar:** **3 prácticas por semana** (`data/semana-XX-practica-1.json`, `-2.json`, `-3.json`), con 10 retos cortos por práctica (2 de Matemáticas, 2 de Lengua, 2 de Ciencias Naturales, 2 de Ciencias Sociales de CyL y 2 de Inglés).
+- **Frecuencia estándar:** **3 prácticas por semana** (`data/semana-XX-practica-1.json`, `-2.json`, `-3.json`, 10 retos cortos por práctica: 2 por materia) + **1 examen semanal** (`data/semana-XX-examen.json`) con **15 preguntas por asignatura** (75 preguntas en total, con pausas activas automáticas cada 4 retos).
 - **Regla de histórico:** **Nunca borrar paquetes ni IDs de preguntas anteriores** para conservar siempre el historial de respuestas en el iPad y en Google Sheets.
 
 Copia y pega cualquiera de estos en Antigravity:
 
-- **Nueva semana (3 prácticas):**
-  > Crea las 3 prácticas de la Semana X (`data/semana-0X-practica-1.json`, `2` y `3`) siguiendo el estándar de Santillana 4.º de Primaria (adaptación Castilla y León) + Inglés, con 10 retos cortos por práctica (2 por materia). Regístralas en `data/manifest.json` sin borrar las semanas anteriores y súbelo a GitHub Pages.
+- **Nueva semana completa (3 prácticas + examen semanal):**
+  > Crea la Semana X completa (`data/semana-0X-practica-1.json`, `2`, `3` con 10 retos cada una + `data/semana-0X-examen.json` con 15 preguntas por asignatura) siguiendo el estándar de Santillana 4.º de Primaria (adaptación Castilla y León) + Inglés. Regístrala en `data/manifest.json` sin borrar semanas anteriores y súbela a GitHub Pages.
 
 - **Reforzar fallos detectados:**
   > Lee la hoja de Google Sheets de Andrew, detecta qué preguntas falló y añade un paquete `data/refuerzo-01.json` con retos divertidos y cortos para reforzar esos conceptos, sin borrar resultados previos. Regístralo en `data/manifest.json` y publícalo.

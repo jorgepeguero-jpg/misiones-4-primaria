@@ -19,6 +19,12 @@
       "description": "10 retos cortos (2 por materia): tiempo, triángulos, llanas, digestión, Muralla de Ávila e Inglés."
     },
     {
+      "id": "semana-01-examen",
+      "title": "Semana 1 · 📝 Examen semanal (15 por materia)",
+      "file": "data/semana-01-examen.json",
+      "description": "Examen completo de la Semana 1: 75 preguntas (15 por cada una de las 5 asignaturas)."
+    },
+    {
       "id": "semana-02-practica-1",
       "title": "Semana 2 · Práctica 1 (CyL + Inglés)",
       "file": "data/semana-02-practica-1.json",
@@ -35,6 +41,12 @@
       "title": "Semana 2 · Práctica 3 (CyL + Inglés)",
       "file": "data/semana-02-practica-3.json",
       "description": "10 retos cortos (2 por materia): medidas, polígonos, energías, Atapuerca, Acueducto de Segovia e Inglés."
+    },
+    {
+      "id": "semana-02-examen",
+      "title": "Semana 2 · 📝 Examen semanal (15 por materia)",
+      "file": "data/semana-02-examen.json",
+      "description": "Examen completo de la Semana 2: 75 preguntas (15 por cada una de las 5 asignaturas)."
     }
   ]
 }

@@ -1,0 +1,661 @@
+{
+  "id": "semana-01-examen",
+  "title": "Semana 1 · Examen semanal",
+  "subjects": [
+    {
+      "id": "matematicas",
+      "name": "Matemáticas",
+      "short": "Mates",
+      "emoji": "🧮",
+      "medal": "Campeón de Mates S1",
+      "desc": "Examen de 15 preguntas: numeración, operaciones, fracciones, euros, tiempo y geometría."
+    },
+    {
+      "id": "lengua",
+      "name": "Lengua Castellana",
+      "short": "Lengua",
+      "emoji": "📚",
+      "medal": "Campeón de Lengua S1",
+      "desc": "Examen de 15 preguntas: acentuación, sustantivos, sinónimos/antónimos, verbos y ortografía."
+    },
+    {
+      "id": "naturales",
+      "name": "Ciencias Naturales",
+      "short": "Naturales",
+      "emoji": "🌿",
+      "medal": "Campeón de Naturales S1",
+      "desc": "Examen de 15 preguntas: seres vivos, cuerpo humano, alimentación, materia y energía."
+    },
+    {
+      "id": "sociales",
+      "name": "Ciencias Sociales",
+      "short": "Sociales",
+      "emoji": "🗺️",
+      "medal": "Campeón de Sociales S1",
+      "desc": "Examen de 15 preguntas: Castilla y León, mapas, ríos, relieve y patrimonio."
+    },
+    {
+      "id": "ingles",
+      "name": "Inglés",
+      "short": "Inglés",
+      "emoji": "🇬🇧",
+      "medal": "English Champion S1",
+      "desc": "15-question exam: school, verb to be, animals, habitats and Present Continuous."
+    }
+  ],
+  "breaks": [
+    { "emoji": "⭐", "text": "Haz 10 saltos de estrella tocando el cielo con las manos." },
+    { "emoji": "🐧", "text": "Camina como un pingüino hasta la puerta y vuelve sonriendo." },
+    { "emoji": "🌬️", "text": "Inhala hondo 4 segundos, aguanta 2 y suelta el aire como un dragón (3 veces)." },
+    { "emoji": "🐸", "text": "Da 5 saltitos de rana suaves en el mismo sitio." },
+    { "emoji": "🤸", "text": "Estira los brazos hacia arriba, luego a la izquierda y luego a la derecha." },
+    { "emoji": "🦩", "text": "Mantén el equilibrio sobre un pie 10 segundos… ¡y cambia al otro!" },
+    { "emoji": "💧", "text": "Relaja los hombros y bebe un sorbito de agua fresca." }
+  ],
+  "questions": [
+    {
+      "id": "s1ex_m01", "subject": "matematicas", "topic": "Valor posicional", "emoji": "🔢",
+      "q": "En el número 73.940, ¿qué valor tiene la cifra 7?",
+      "visual": "<span><strong>7</strong>3.940</span>",
+      "options": ["700", "7.000", "70.000", "700.000"], "answer": 2,
+      "hint": "El 7 está en las decenas de millar (DM).",
+      "explanation": "7 decenas de millar equivalen a 70.000."
+    },
+    {
+      "id": "s1ex_m02", "subject": "matematicas", "topic": "Números romanos", "emoji": "🏛️",
+      "q": "¿Qué número representa el número romano XIX?",
+      "visual": "<span>X = 10 · IX = 9</span>",
+      "options": ["11", "19", "21", "29"], "answer": 1,
+      "hint": "Suma X (10) + IX (9).",
+      "explanation": "XIX significa 10 + 9 = 19."
+    },
+    {
+      "id": "s1ex_m03", "subject": "matematicas", "topic": "Aproximación", "emoji": "🎯",
+      "q": "¿Cuál es la aproximación de 4.820 al millar más cercano?",
+      "visual": "<span>4.000 ← 4.820 → 5.000</span>",
+      "options": ["4.000", "4.800", "5.000", "4.900"], "answer": 2,
+      "hint": "Como las centenas son 8 (mayor o igual que 5), sube al millar siguiente.",
+      "explanation": "4.820 está mucho más cerca de 5.000 que de 4.000."
+    },
+    {
+      "id": "s1ex_m04", "subject": "matematicas", "topic": "Propiedad conmutativa", "emoji": "🔄",
+      "q": "Si 36 + 14 = 50, ¿cuánto es 14 + 36?",
+      "visual": "<span>36 + 14 = 14 + 36</span>",
+      "options": ["40", "50", "60", "22"], "answer": 1,
+      "hint": "El orden de los sumandos no cambia el resultado.",
+      "explanation": "Por la propiedad conmutativa de la suma, 14 + 36 también es 50."
+    },
+    {
+      "id": "s1ex_m05", "subject": "matematicas", "topic": "Paréntesis", "emoji": "🧮",
+      "q": "¿Cuál es el resultado de (30 − 12) + 5?",
+      "visual": "<span>(30 − 12) + 5 = ?</span>",
+      "options": ["13", "23", "25", "18"], "answer": 1,
+      "hint": "Haz primero 30 − 12 = 18.",
+      "explanation": "30 − 12 = 18, y 18 + 5 = 23."
+    },
+    {
+      "id": "s1ex_m06", "subject": "matematicas", "topic": "Multiplicación", "emoji": "✖️",
+      "q": "Una caja tiene 24 lápices. ¿Cuántos lápices hay en 5 cajas?",
+      "visual": "<span>24 × 5 = ?</span>",
+      "options": ["100", "110", "120", "125"], "answer": 2,
+      "hint": "Multiplica 20 × 5 = 100 y 4 × 5 = 20.",
+      "explanation": "100 + 20 = 120 lápices en total."
+    },
+    {
+      "id": "s1ex_m07", "subject": "matematicas", "topic": "Multiplicación por 100", "emoji": "💯",
+      "q": "¿Cuánto es 47 × 100?",
+      "visual": "<span>47 × 100 = ?</span>",
+      "options": ["470", "4.700", "47.000", "4.070"], "answer": 1,
+      "hint": "Al multiplicar por 100, añade dos ceros a la derecha.",
+      "explanation": "47 × 100 = 4.700."
+    },
+    {
+      "id": "s1ex_m08", "subject": "matematicas", "topic": "División con resto", "emoji": "🍪",
+      "q": "Si repartes 35 galletas entre 6 niños en partes iguales, ¿cuántas galletas sobran?",
+      "visual": "<span>35 ÷ 6 → 6 × 5 = 30</span>",
+      "options": ["Sobran 2", "Sobran 3", "Sobran 5", "No sobra ninguna"], "answer": 2,
+      "hint": "Cada niño recibe 5 galletas (30 en total). ¿Cuántas faltan hasta 35?",
+      "explanation": "35 − 30 = 5 galletas sobran."
+    },
+    {
+      "id": "s1ex_m09", "subject": "matematicas", "topic": "Fracciones", "emoji": "🍫",
+      "q": "En la fracción 3/7, ¿cómo se llama el número 3?",
+      "visual": "<span><strong>3</strong> / 7</span>",
+      "options": ["Denominador", "Numerador", "Cociente", "Resto"], "answer": 1,
+      "hint": "El número de arriba indica cuántas partes tomamos.",
+      "explanation": "El número de arriba es el numerador y el de abajo es el denominador."
+    },
+    {
+      "id": "s1ex_m10", "subject": "matematicas", "topic": "Suma de fracciones", "emoji": "🍕",
+      "q": "¿Cuánto es 1/5 + 2/5?",
+      "visual": "<span>1/5 + 2/5 = ?</span>",
+      "options": ["3/10", "3/5", "2/5", "5/5"], "answer": 1,
+      "hint": "Suma solo los numeradores y deja el 5 debajo.",
+      "explanation": "1/5 + 2/5 = 3/5."
+    },
+    {
+      "id": "s1ex_m11", "subject": "matematicas", "topic": "Decimales y euros", "emoji": "💶",
+      "q": "Compras un cuaderno de 1,80 € y una goma de 0,70 €. ¿Cuánto pagas en total?",
+      "visual": "<span>1,80 € + 0,70 € = ?</span>",
+      "options": ["2,40 €", "2,50 €", "2,60 €", "1,50 €"], "answer": 1,
+      "hint": "1,80 + 0,20 = 2,00 €, y te quedan 0,50 € por sumar.",
+      "explanation": "1,80 € + 0,70 € = 2,50 €."
+    },
+    {
+      "id": "s1ex_m12", "subject": "matematicas", "topic": "Unidades de tiempo", "emoji": "⏱️",
+      "q": "¿Cuántos minutos son 1 hora y media?",
+      "visual": "<span>1 h = 60 min · media hora = 30 min</span>",
+      "options": ["80 minutos", "90 minutos", "100 minutos", "75 minutos"], "answer": 1,
+      "hint": "Suma 60 + 30.",
+      "explanation": "60 + 30 = 90 minutos."
+    },
+    {
+      "id": "s1ex_m13", "subject": "matematicas", "topic": "Ángulos", "emoji": "📐",
+      "q": "¿Cuánto mide un ángulo recto (como la esquina de un libro)?",
+      "visual": "<span>∟ Ángulo recto</span>",
+      "options": ["45°", "90°", "180°", "60°"], "answer": 1,
+      "hint": "Es exactamente un cuarto de vuelta completa.",
+      "explanation": "Un ángulo recto mide siempre 90°."
+    },
+    {
+      "id": "s1ex_m14", "subject": "matematicas", "topic": "Triángulos", "emoji": "🔺",
+      "q": "¿Cómo se llama un triángulo que tiene 2 lados iguales y 1 diferente?",
+      "visual": "<span>🔺 2 lados iguales</span>",
+      "options": ["Equilátero", "Isósceles", "Escaleno", "Cuadrado"], "answer": 1,
+      "hint": "Equilátero tiene 3 iguales; escaleno, los 3 distintos.",
+      "explanation": "El triángulo isósceles tiene 2 lados iguales y 1 desigual."
+    },
+    {
+      "id": "s1ex_m15", "subject": "matematicas", "topic": "Perímetro", "emoji": "📏",
+      "q": "Un cuadrado tiene lados de 7 cm. ¿Cuál es su perímetro?",
+      "visual": "<span>7 cm + 7 cm + 7 cm + 7 cm</span>",
+      "options": ["14 cm", "21 cm", "28 cm", "49 cm"], "answer": 2,
+      "hint": "El perímetro es la suma de los 4 lados.",
+      "explanation": "7 × 4 = 28 cm de perímetro."
+    },
+
+    {
+      "id": "s1ex_l01", "subject": "lengua", "topic": "Sílabas", "emoji": "👏",
+      "q": "¿Cuántas sílabas tiene la palabra «mariposa»?",
+      "visual": "<span>ma - ri - po - sa</span>",
+      "options": ["2 sílabas", "3 sílabas", "4 sílabas", "5 sílabas"], "answer": 2,
+      "hint": "Da una palmada por cada sílaba.",
+      "explanation": "Ma-ri-po-sa tiene 4 sílabas."
+    },
+    {
+      "id": "s1ex_l02", "subject": "lengua", "topic": "Palabras agudas", "emoji": "✍️",
+      "q": "¿Cuál de estas palabras es AGUDA con tilde?",
+      "visual": "<span>Sílaba fuerte al final + acaba en vocal, n o s</span>",
+      "options": ["lápiz", "balón", "mesa", "cántaro"], "answer": 1,
+      "hint": "Ba-LÓN termina en n.",
+      "explanation": "«Balón» es aguda y lleva tilde porque termina en n."
+    },
+    {
+      "id": "s1ex_l03", "subject": "lengua", "topic": "Palabras llanas", "emoji": "✏️",
+      "q": "¿Por qué lleva tilde la palabra llana «árbol»?",
+      "visual": "<span>ÁR-bol</span>",
+      "options": ["Porque termina en vocal", "Porque no termina en n, s ni vocal", "Porque es esdrújula", "Porque empieza por a"], "answer": 1,
+      "hint": "Recuerda la regla de las palabras llanas.",
+      "explanation": "Las palabras llanas llevan tilde cuando NO acaban en n, s ni vocal (árbol acaba en l)."
+    },
+    {
+      "id": "s1ex_l04", "subject": "lengua", "topic": "Palabras esdrújulas", "emoji": "🎵",
+      "q": "¿Cuál de estas palabras es ESDRÚJULA?",
+      "visual": "<span>Sílaba fuerte en la antepenúltima sílaba</span>",
+      "options": ["canción", "música", "papel", "reloj"], "answer": 1,
+      "hint": "MÚ-si-ca tiene la fuerza en la tercera sílaba desde el final.",
+      "explanation": "«Música» es esdrújula y siempre lleva tilde."
+    },
+    {
+      "id": "s1ex_l05", "subject": "lengua", "topic": "Sinónimos", "emoji": "🤝",
+      "q": "¿Cuál es un sinónimo de «veloz»?",
+      "visual": "<span>veloz = ?</span>",
+      "options": ["lento", "rápido", "pequeño", "antiguo"], "answer": 1,
+      "hint": "Los sinónimos significan lo mismo o casi lo mismo.",
+      "explanation": "«Rápido» y «veloz» son sinónimos."
+    },
+    {
+      "id": "s1ex_l06", "subject": "lengua", "topic": "Antónimos", "emoji": "🔄",
+      "q": "¿Cuál es el antónimo de «oscuro»?",
+      "visual": "<span>oscuro ↔ ?</span>",
+      "options": ["negro", "claro", "frío", "grande"], "answer": 1,
+      "hint": "Busca la palabra que significa lo contrario.",
+      "explanation": "El antónimo de «oscuro» es «claro»."
+    },
+    {
+      "id": "s1ex_l07", "subject": "lengua", "topic": "Sustantivos propios", "emoji": "🏷️",
+      "q": "¿Cuál de estas palabras es un sustantivo PROPIO y va con mayúscula?",
+      "visual": "<span>Nombres de personas, ciudades o ríos</span>",
+      "options": ["ciudad", "montaña", "Valladolid", "perro"], "answer": 2,
+      "hint": "Es el nombre concreto de una ciudad.",
+      "explanation": "«Valladolid» es un sustantivo propio y se escribe con mayúscula inicial."
+    },
+    {
+      "id": "s1ex_l08", "subject": "lengua", "topic": "Sustantivos colectivos", "emoji": "🌲",
+      "q": "¿Qué sustantivo colectivo nombra un conjunto de árboles?",
+      "visual": "<span>🌲🌳🌲🌳 = ?</span>",
+      "options": ["Arboleda / bosque", "Rebaño", "Cardumen", "Orquesta"], "answer": 0,
+      "hint": "Un lugar lleno de muchos árboles juntos.",
+      "explanation": "Un conjunto de árboles se llama bosque o arboleda."
+    },
+    {
+      "id": "s1ex_l09", "subject": "lengua", "topic": "Adjetivos", "emoji": "🎨",
+      "q": "En «El perro juguetón corre», ¿qué palabra es el ADJETIVO?",
+      "visual": "<span>¿Cómo es el perro?</span>",
+      "options": ["El", "perro", "juguetón", "corre"], "answer": 2,
+      "hint": "El adjetivo dice una cualidad del sustantivo.",
+      "explanation": "«Juguetón» es el adjetivo porque describe cómo es el perro."
+    },
+    {
+      "id": "s1ex_l10", "subject": "lengua", "topic": "Verbos", "emoji": "🏃",
+      "q": "¿Cuál de estas palabras es un VERBO (indica una acción)?",
+      "visual": "<span>Acciones que se pueden conjugar</span>",
+      "options": ["mesa", "azul", "saltar", "ayer"], "answer": 2,
+      "hint": "Prueba a decir: yo ..., tú ..., él ...",
+      "explanation": "«Saltar» es un verbo porque expresa una acción."
+    },
+    {
+      "id": "s1ex_l11", "subject": "lengua", "topic": "Tiempos verbales", "emoji": "⏳",
+      "q": "¿En qué tiempo está el verbo en «Ayer jugué al fútbol»?",
+      "visual": "<span>Ayer <strong>jugué</strong></span>",
+      "options": ["Presente", "Pasado", "Futuro", "Infinitivo"], "answer": 1,
+      "hint": "«Ayer» indica algo que ya ocurrió.",
+      "explanation": "«Jugué» está en pasado."
+    },
+    {
+      "id": "s1ex_l12", "subject": "lengua", "topic": "Ortografía m antes de p y b", "emoji": "🔤",
+      "q": "¿Cuál de estas palabras está escrita CORRECTAMENTE?",
+      "visual": "<span>Delante de p y b se escribe m</span>",
+      "options": ["canpana", "campana", "tanbor", "bonbero"], "answer": 1,
+      "hint": "Mira qué letra va justo antes de la p.",
+      "explanation": "Se escribe «campana» porque delante de p siempre va m."
+    },
+    {
+      "id": "s1ex_l13", "subject": "lengua", "topic": "Ortografía h", "emoji": "🥚",
+      "q": "¿Cuál de estas palabras se escribe con H inicial?",
+      "visual": "<span>Palabras que empiezan por hue-, hie-</span>",
+      "options": ["uevo", "huevo", "árbol", "oso"], "answer": 1,
+      "hint": "Todas las palabras que empiezan por «hue-» llevan h.",
+      "explanation": "«Huevo» lleva h porque empieza por hue-."
+    },
+    {
+      "id": "s1ex_l14", "subject": "lengua", "topic": "Signos de puntuación", "emoji": "❓",
+      "q": "¿Qué signos usamos en español al principio y al final de una pregunta?",
+      "visual": "<span>¿Cómo te llamas?</span>",
+      "options": ["Comas", "Signos de interrogación (¿ ?)", "Paréntesis", "Puntos suspensivos"], "answer": 1,
+      "hint": "En español se ponen tanto al abrir como al cerrar.",
+      "explanation": "Las preguntas llevan signos de interrogación al principio (¿) y al final (?)."
+    },
+    {
+      "id": "s1ex_l15", "subject": "lengua", "topic": "Comprensión lectora", "emoji": "📖",
+      "q": "«El gato de Sofía se escondió debajo de la cama cuando oyó el trueno». ¿Por qué se escondió el gato?",
+      "visual": "<span>⚡ Trueno → 🐱 debajo de la cama</span>",
+      "options": ["Porque tenía hambre", "Porque oyó un trueno", "Porque quería jugar", "Porque era de noche"], "answer": 1,
+      "hint": "Lee el final de la frase.",
+      "explanation": "El texto dice que se escondió cuando oyó el trueno."
+    },
+
+    {
+      "id": "s1ex_n01", "subject": "naturales", "topic": "Funciones vitales", "emoji": "🧬",
+      "q": "¿Cuáles son las tres funciones vitales de todos los seres vivos?",
+      "visual": "<span>Comer · Sentir el entorno · Tener crías</span>",
+      "options": ["Correr, dormir y jugar", "Nutrición, relación y reproducción", "Volar, nadar y saltar", "Leer, escribir y pensar"], "answer": 1,
+      "hint": "Todos los seres vivos se alimentan, se relacionan y se reproducen.",
+      "explanation": "Las tres funciones vitales son nutrición, relación y reproducción."
+    },
+    {
+      "id": "s1ex_n02", "subject": "naturales", "topic": "Vertebrados", "emoji": "🦴",
+      "q": "¿Qué tienen en común todos los animales vertebrados?",
+      "visual": "<span>🐟 🐸 🦎 🐦 🐶</span>",
+      "options": ["Tienen alas", "Tienen esqueleto interno con columna vertebral", "Viven todos en el mar", "Tienen 6 patas"], "answer": 1,
+      "hint": "La palabra «vertebrado» viene de «vértebra».",
+      "explanation": "Todos los vertebrados tienen esqueleto interno y columna vertebral."
+    },
+    {
+      "id": "s1ex_n03", "subject": "naturales", "topic": "Mamíferos", "emoji": "🐋",
+      "q": "Aunque vive en el mar, ¿a qué grupo pertenece la ballena?",
+      "visual": "<span>Respira por pulmones y amamanta a sus crías</span>",
+      "options": ["Peces", "Mamíferos", "Anfibios", "Reptiles"], "answer": 1,
+      "hint": "Sus crías beben leche materna y sale a respirar aire.",
+      "explanation": "La ballena es un mamífero marino."
+    },
+    {
+      "id": "s1ex_n04", "subject": "naturales", "topic": "Invertebrados", "emoji": "🦋",
+      "q": "¿Cuántas patas tienen los insectos como la mariposa o la hormiga?",
+      "visual": "<span>🐜 🦋 🐝</span>",
+      "options": ["4 patas", "6 patas", "8 patas", "10 patas"], "answer": 1,
+      "hint": "Las arañas tienen 8, los insectos tienen 2 menos.",
+      "explanation": "Todos los insectos tienen 6 patas."
+    },
+    {
+      "id": "s1ex_n05", "subject": "naturales", "topic": "Partes de la planta", "emoji": "🌿",
+      "q": "¿Qué parte de la planta absorbe el agua y las sales minerales del suelo?",
+      "visual": "<span>Debajo de la tierra</span>",
+      "options": ["La flor", "La raíz", "El fruto", "Los pétalos"], "answer": 1,
+      "hint": "También sujeta la planta al suelo.",
+      "explanation": "La raíz absorbe agua y sales minerales y fija la planta a la tierra."
+    },
+    {
+      "id": "s1ex_n06", "subject": "naturales", "topic": "Aparato digestivo", "emoji": "🍎",
+      "q": "¿En qué órgano empieza la digestión al masticar la comida?",
+      "visual": "<span>Dientes + saliva</span>",
+      "options": ["En la boca", "En el corazón", "En los pulmones", "En los riñones"], "answer": 0,
+      "hint": "Es por donde entran los alimentos.",
+      "explanation": "La digestión comienza en la boca."
+    },
+    {
+      "id": "s1ex_n07", "subject": "naturales", "topic": "Aparato circulatorio", "emoji": "❤️",
+      "q": "¿Qué órgano bombea la sangre por todo el cuerpo?",
+      "visual": "<span>💓 Latido constante</span>",
+      "options": ["El estómago", "El corazón", "El cerebro", "El hígado"], "answer": 1,
+      "hint": "Puedes sentir sus latidos en el pecho.",
+      "explanation": "El corazón actúa como una bomba que impulsa la sangre por todo el cuerpo."
+    },
+    {
+      "id": "s1ex_n08", "subject": "naturales", "topic": "Sentidos", "emoji": "👁️",
+      "q": "¿Cuál es el órgano del sentido del oído?",
+      "visual": "<span>Escuchar música y voces</span>",
+      "options": ["El ojo", "El oído (oreja)", "La nariz", "La lengua"], "answer": 1,
+      "hint": "Nos permite captar los sonidos.",
+      "explanation": "El oído es el órgano con el que percibimos los sonidos."
+    },
+    {
+      "id": "s1ex_n09", "subject": "naturales", "topic": "Alimentación saludable", "emoji": "🥦",
+      "q": "¿Qué debemos beber principalmente para hidratarnos cada día?",
+      "visual": "<span>💧 Hidratación</span>",
+      "options": ["Refrescos azucarados", "Agua", "Batidos industriales", "Café"], "answer": 1,
+      "hint": "Es transparente, natural y esencial para la vida.",
+      "explanation": "El agua es la bebida más saludable y necesaria para nuestro cuerpo."
+    },
+    {
+      "id": "s1ex_n10", "subject": "naturales", "topic": "Estados de la materia", "emoji": "💧",
+      "q": "¿En qué estado está el agua cuando sale vapor de una olla hirviendo?",
+      "visual": "<span>💨 Vapor de agua</span>",
+      "options": ["Sólido", "Líquido", "Gaseoso", "Congelado"], "answer": 2,
+      "hint": "Se extiende por el aire como un gas.",
+      "explanation": "El vapor de agua es agua en estado gaseoso."
+    },
+    {
+      "id": "s1ex_n11", "subject": "naturales", "topic": "Mezclas", "emoji": "🥗",
+      "q": "Una ensalada de lechuga, tomate y maíz, donde se ven sus ingredientes, es una mezcla...",
+      "visual": "<span>🥬 + 🍅 + 🌽</span>",
+      "options": ["Homogénea", "Heterogénea", "Gaseosa", "Pura"], "answer": 1,
+      "hint": "Cuando se distinguen sus componentes a simple vista es heterogénea.",
+      "explanation": "En una mezcla heterogénea podemos ver sus ingredientes por separado."
+    },
+    {
+      "id": "s1ex_n12", "subject": "naturales", "topic": "Reciclaje", "emoji": "♻️",
+      "q": "¿En qué contenedor de reciclaje se tiran las botellas de plástico y latas en España?",
+      "visual": "<span>🧴 🥫 → 🟡</span>",
+      "options": ["Contenedor azul", "Contenedor amarillo", "Contenedor verde", "Contenedor marrón"], "answer": 1,
+      "hint": "Azul es papel/cartón, verde es vidrio.",
+      "explanation": "Envases de plástico, latas y briks van al contenedor amarillo."
+    },
+    {
+      "id": "s1ex_n13", "subject": "naturales", "topic": "Energía solar", "emoji": "☀️",
+      "q": "¿De dónde obtienen energía las placas solares?",
+      "visual": "<span>☀️ → ⚡</span>",
+      "options": ["Del petróleo", "De la luz del Sol", "Del carbón", "De las pilas"], "answer": 1,
+      "hint": "Su propio nombre lo dice: placas «solares».",
+      "explanation": "Las placas solares transforman la luz del Sol en energía."
+    },
+    {
+      "id": "s1ex_n14", "subject": "naturales", "topic": "Máquinas simples", "emoji": "⚙️",
+      "q": "¿Cuál de estos objetos es una máquina simple?",
+      "visual": "<span>Ayuda a levantar o mover pesos con menos esfuerzo</span>",
+      "options": ["Una palanca o una polea", "Un ordenador", "Un avión", "Un televisor"], "answer": 0,
+      "hint": "Las máquinas simples tienen muy pocas piezas.",
+      "explanation": "La palanca, la polea, la rueda y el plano inclinado son máquinas simples."
+    },
+    {
+      "id": "s1ex_n15", "subject": "naturales", "topic": "Hábitos saludables", "emoji": "😴",
+      "q": "¿Por qué es tan importante dormir bien cada noche (unas 9-10 horas)?",
+      "visual": "<span>🌙 Descanso</span>",
+      "options": ["Para no crecer", "Para que el cerebro y el cuerpo descansen y recuperen energía", "Solo para soñar", "No hace falta dormir"], "answer": 1,
+      "hint": "Cuando duermes bien aprendes mejor y tienes más energía.",
+      "explanation": "Dormir bien ayuda a crecer, consolidar lo aprendido y recuperar fuerzas."
+    },
+
+    {
+      "id": "s1ex_s01", "subject": "sociales", "topic": "Sistema Solar", "emoji": "🪐",
+      "q": "¿Cuál es la estrella que está en el centro de nuestro Sistema Solar?",
+      "visual": "<span>Nos da luz y calor</span>",
+      "options": ["La Luna", "El Sol", "Marte", "Júpiter"], "answer": 1,
+      "hint": "Todos los planetas giran a su alrededor.",
+      "explanation": "El Sol es la estrella central del Sistema Solar."
+    },
+    {
+      "id": "s1ex_s02", "subject": "sociales", "topic": "Movimientos de la Tierra", "emoji": "🌍",
+      "q": "¿Qué produce el movimiento de ROTACIÓN de la Tierra sobre sí misma (24 horas)?",
+      "visual": "<span>☀️ Día y 🌙 Noche</span>",
+      "options": ["Las estaciones del año", "El día y la noche", "Los terremotos", "Los ríos"], "answer": 1,
+      "hint": "Tarda 24 horas en dar una vuelta completa.",
+      "explanation": "La rotación de la Tierra da lugar a la sucesión del día y la noche."
+    },
+    {
+      "id": "s1ex_s03", "subject": "sociales", "topic": "Puntos cardinales", "emoji": "🧭",
+      "q": "Si el Norte está delante de ti, ¿qué punto cardinal queda detrás de ti?",
+      "visual": "<span>N ⬆️ · ⬇️ ?</span>",
+      "options": ["Este", "Oeste", "Sur", "Noreste"], "answer": 2,
+      "hint": "Es el punto opuesto al Norte.",
+      "explanation": "El Sur es el punto cardinal opuesto al Norte."
+    },
+    {
+      "id": "s1ex_s04", "subject": "sociales", "topic": "Mapas", "emoji": "🗺️",
+      "q": "¿Cómo se llama el recuadro de un mapa que explica qué significa cada símbolo y color?",
+      "visual": "<span>🟦 Río · 🔺 Montaña · ⚫ Ciudad</span>",
+      "options": ["La brújula", "La leyenda", "El meridiano", "El ecuador"], "answer": 1,
+      "hint": "Te ayuda a «leer» el mapa.",
+      "explanation": "La leyenda explica el significado de los símbolos y colores del mapa."
+    },
+    {
+      "id": "s1ex_s05", "subject": "sociales", "topic": "Castilla y León", "emoji": "🏰",
+      "q": "¿Cuántas provincias tiene Castilla y León?",
+      "visual": "<span>La comunidad autónoma más extensa de España</span>",
+      "options": ["5", "7", "9", "12"], "answer": 2,
+      "hint": "Ávila, Burgos, León, Palencia, Salamanca, Segovia, Soria, Valladolid y Zamora.",
+      "explanation": "Castilla y León tiene 9 provincias."
+    },
+    {
+      "id": "s1ex_s06", "subject": "sociales", "topic": "Provincias de CyL", "emoji": "📍",
+      "q": "¿Cuál de estas ciudades NO pertenece a Castilla y León?",
+      "visual": "<span>Comprueba las 9 provincias de CyL</span>",
+      "options": ["Salamanca", "Segovia", "Zaragoza", "Zamora"], "answer": 2,
+      "hint": "Una de ellas es la capital de Aragón.",
+      "explanation": "Zaragoza está en Aragón; Salamanca, Segovia y Zamora son de Castilla y León."
+    },
+    {
+      "id": "s1ex_s07", "subject": "sociales", "topic": "Ríos de CyL", "emoji": "🌊",
+      "q": "¿Qué gran río atraviesa Castilla y León y pasa por Soria, Zamora y Toro?",
+      "visual": "<span>El río más importante de Castilla y León</span>",
+      "options": ["Duero", "Guadiana", "Segura", "Llobregat"], "answer": 0,
+      "hint": "Nace en los Picos de Urbión, en Soria.",
+      "explanation": "El río Duero es el eje fluvial principal de Castilla y León."
+    },
+    {
+      "id": "s1ex_s08", "subject": "sociales", "topic": "Afluentes del Duero", "emoji": "🏞️",
+      "q": "¿Por qué ciudad de Castilla y León pasa el río Pisuerga?",
+      "visual": "<span>Afluente del río Duero</span>",
+      "options": ["Valladolid", "Almería", "Cádiz", "Murcia"], "answer": 0,
+      "hint": "Es la sede de las Cortes y la Junta de Castilla y León.",
+      "explanation": "El río Pisuerga pasa por Valladolid antes de desembocar en el Duero."
+    },
+    {
+      "id": "s1ex_s09", "subject": "sociales", "topic": "Relieve de CyL", "emoji": "🏔️",
+      "q": "¿Qué cordillera limita Castilla y León por el norte?",
+      "visual": "<span>⬆️ Norte de León, Palencia y Burgos</span>",
+      "options": ["Cordillera Cantábrica", "Pirineos", "Sierra Nevada", "Sistema Bético"], "answer": 0,
+      "hint": "Está cerca del mar Cantábrico.",
+      "explanation": "La Cordillera Cantábrica cierra Castilla y León por el norte."
+    },
+    {
+      "id": "s1ex_s10", "subject": "sociales", "topic": "Relieve de CyL", "emoji": "⛰️",
+      "q": "¿Qué sistema montañoso limita Castilla y León por el sur (Ávila, Segovia, Salamanca)?",
+      "visual": "<span>⬇️ Sur de Castilla y León (Sierra de Gredos y Guadarrama)</span>",
+      "options": ["Sistema Central", "Montes de Toledo", "Pirineos", "Cordillera Costero-Catalana"], "answer": 0,
+      "hint": "Incluye la Sierra de Gredos y la Sierra de Guadarrama.",
+      "explanation": "El Sistema Central separa Castilla y León de Madrid y Extremadura."
+    },
+    {
+      "id": "s1ex_s11", "subject": "sociales", "topic": "Patrimonio de CyL", "emoji": "🏰",
+      "q": "¿En qué ciudad de Castilla y León está la famosa Muralla medieval completa?",
+      "visual": "<span>Patrimonio de la Humanidad</span>",
+      "options": ["Ávila", "Málaga", "Alicante", "Vigo"], "answer": 0,
+      "hint": "Empieza por A.",
+      "explanation": "La Muralla de Ávila es famosa en todo el mundo."
+    },
+    {
+      "id": "s1ex_s12", "subject": "sociales", "topic": "Patrimonio de CyL", "emoji": "🎓",
+      "q": "¿Qué ciudad de Castilla y León tiene la universidad más antigua de España (1218)?",
+      "visual": "<span>Famosa también por su Plaza Mayor y la rana en la fachada</span>",
+      "options": ["Salamanca", "Granada", "Bilbao", "Palma"], "answer": 0,
+      "hint": "Pasa por ella el río Tormes.",
+      "explanation": "La Universidad de Salamanca fue fundada en 1218 y es la más antigua de España."
+    },
+    {
+      "id": "s1ex_s13", "subject": "sociales", "topic": "Ríos de España", "emoji": "🇪🇸",
+      "q": "¿Cuál es el río más caudaloso de España (pasa por Zaragoza y desemboca en el Mediterráneo)?",
+      "visual": "<span>Nace en Cantabria y atraviesa el norte de Burgos y Aragón</span>",
+      "options": ["Río Ebro", "Río Tormes", "Río Júcar", "Río Odiel"], "answer": 0,
+      "hint": "Empieza por E y tiene 4 letras.",
+      "explanation": "El río Ebro es el más caudaloso de España."
+    },
+    {
+      "id": "s1ex_s14", "subject": "sociales", "topic": "Tiempo y clima", "emoji": "🌧️",
+      "q": "¿Qué instrumento mide la cantidad de lluvia que cae?",
+      "visual": "<span>🌧️ Litros por metro cuadrado</span>",
+      "options": ["Termómetro", "Pluviómetro", "Veleta", "Reloj"], "answer": 1,
+      "hint": "«Pluvio-» viene de lluvia.",
+      "explanation": "El pluviómetro mide las precipitaciones (lluvia)."
+    },
+    {
+      "id": "s1ex_s15", "subject": "sociales", "topic": "Historia", "emoji": "🏺",
+      "q": "¿Cómo se llama la etapa de la Historia anterior a la invención de la escritura?",
+      "visual": "<span>Pinturas rupestres, fuego y herramientas de piedra</span>",
+      "options": ["Edad Moderna", "Prehistoria", "Edad Contemporánea", "Edad Media"], "answer": 1,
+      "hint": "«Pre-» significa antes de.",
+      "explanation": "La Prehistoria abarca desde los primeros seres humanos hasta la invención de la escritura."
+    },
+
+    {
+      "id": "s1ex_en01", "subject": "ingles", "lang": "en-GB", "topic": "Verb to be", "emoji": "👋",
+      "q": "Complete: «Hello! I ___ Andrew.»",
+      "visual": "<span>I + to be</span>",
+      "options": ["is", "am", "are", "be"], "answer": 1,
+      "hint": "Con «I» siempre usamos «am».",
+      "explanation": "Se dice «I am Andrew»."
+    },
+    {
+      "id": "s1ex_en02", "subject": "ingles", "lang": "en-GB", "topic": "Verb to be", "emoji": "👧",
+      "q": "Complete: «She ___ my best friend.»",
+      "visual": "<span>He / She / It + ?</span>",
+      "options": ["am", "is", "are", "be"], "answer": 1,
+      "hint": "Con «she» (ella) usamos «is».",
+      "explanation": "«She is my best friend»."
+    },
+    {
+      "id": "s1ex_en03", "subject": "ingles", "lang": "en-GB", "topic": "Verb to be", "emoji": "👫",
+      "q": "Complete: «We ___ in 4th grade.»",
+      "visual": "<span>We (nosotros) + ?</span>",
+      "options": ["is", "am", "are", "has"], "answer": 2,
+      "hint": "Para plural (we, you, they) usamos «are».",
+      "explanation": "«We are in 4th grade»."
+    },
+    {
+      "id": "s1ex_en04", "subject": "ingles", "lang": "en-GB", "topic": "School subjects", "emoji": "🎨",
+      "q": "In which subject do we draw and paint pictures?",
+      "visual": "<span>🖌️ 🎨</span>",
+      "options": ["Maths", "Art", "Science", "PE"], "answer": 1,
+      "hint": "Es Plástica / Arte en inglés.",
+      "explanation": "In Art we draw and paint."
+    },
+    {
+      "id": "s1ex_en05", "subject": "ingles", "lang": "en-GB", "topic": "School subjects", "emoji": "⚽",
+      "q": "In which subject do we run, jump and play sports?",
+      "visual": "<span>🏃 🏀 ⚽</span>",
+      "options": ["PE (Physical Education)", "Music", "English", "History"], "answer": 0,
+      "hint": "Son las siglas de Educación Física en inglés.",
+      "explanation": "PE stands for Physical Education."
+    },
+    {
+      "id": "s1ex_en06", "subject": "ingles", "lang": "en-GB", "topic": "School objects", "emoji": "📏",
+      "q": "What do you use to measure lines in centimetres?",
+      "visual": "<span>📏</span>",
+      "options": ["A rubber", "A ruler", "A pencil case", "A chair"], "answer": 1,
+      "hint": "«Regla» en inglés.",
+      "explanation": "A ruler is used to measure lines."
+    },
+    {
+      "id": "s1ex_en07", "subject": "ingles", "lang": "en-GB", "topic": "Days of the week", "emoji": "📅",
+      "q": "Which day comes after Tuesday?",
+      "visual": "<span>Monday → Tuesday → ?</span>",
+      "options": ["Monday", "Wednesday", "Friday", "Sunday"], "answer": 1,
+      "hint": "Es «miércoles» en inglés.",
+      "explanation": "Wednesday comes after Tuesday."
+    },
+    {
+      "id": "s1ex_en08", "subject": "ingles", "lang": "en-GB", "topic": "Numbers", "emoji": "🔢",
+      "q": "How do you write 45 in English?",
+      "visual": "<span>45</span>",
+      "options": ["Fifty-four", "Forty-five", "Fourteen-five", "Four-five"], "answer": 1,
+      "hint": "40 = forty, 5 = five.",
+      "explanation": "45 is «forty-five»."
+    },
+    {
+      "id": "s1ex_en09", "subject": "ingles", "lang": "en-GB", "topic": "Animals", "emoji": "🦒",
+      "q": "Which animal is very tall and has a long neck?",
+      "visual": "<span>🦒</span>",
+      "options": ["Elephant", "Giraffe", "Frog", "Monkey"], "answer": 1,
+      "hint": "Vive en la sabana y come hojas altas.",
+      "explanation": "A giraffe is very tall and has a long neck."
+    },
+    {
+      "id": "s1ex_en10", "subject": "ingles", "lang": "en-GB", "topic": "Habitats", "emoji": "🐪",
+      "q": "Where do camels live?",
+      "visual": "<span>🐪 🌵 ☀️</span>",
+      "options": ["In the desert", "In the ocean", "In the jungle", "At the North Pole"], "answer": 0,
+      "hint": "Es un lugar muy seco con arena.",
+      "explanation": "Camels live in the desert."
+    },
+    {
+      "id": "s1ex_en11", "subject": "ingles", "lang": "en-GB", "topic": "Present continuous", "emoji": "⚽",
+      "q": "Complete: «Look! The boys ___ football.»",
+      "visual": "<span>The boys (plural) + right now</span>",
+      "options": ["is playing", "are playing", "plays", "playing"], "answer": 1,
+      "hint": "Con plural usamos «are» + verbo-ing.",
+      "explanation": "«The boys are playing football»."
+    },
+    {
+      "id": "s1ex_en12", "subject": "ingles", "lang": "en-GB", "topic": "Present continuous", "emoji": "🎵",
+      "q": "Complete: «I ___ to music at the moment.»",
+      "visual": "<span>🎧 I + am + verb-ing</span>",
+      "options": ["am listening", "is listening", "are listening", "listens"], "answer": 0,
+      "hint": "Con «I» usamos «am» + listening.",
+      "explanation": "«I am listening to music at the moment»."
+    },
+    {
+      "id": "s1ex_en13", "subject": "ingles", "lang": "en-GB", "topic": "Have got", "emoji": "🐕",
+      "q": "Complete: «He ___ got a brown dog.»",
+      "visual": "<span>He / She / It + has got</span>",
+      "options": ["have", "has", "is", "are"], "answer": 1,
+      "hint": "Con «he» usamos «has got».",
+      "explanation": "«He has got a brown dog»."
+    },
+    {
+      "id": "s1ex_en14", "subject": "ingles", "lang": "en-GB", "topic": "Weather", "emoji": "☔",
+      "q": "Take your umbrella! It is ___ today.",
+      "visual": "<span>🌧️ ☔</span>",
+      "options": ["sunny", "rainy", "windy", "hot"], "answer": 1,
+      "hint": "Usamos paraguas cuando está lloviendo.",
+      "explanation": "«It is rainy today» significa que hoy está lluvioso."
+    },
+    {
+      "id": "s1ex_en15", "subject": "ingles", "lang": "en-GB", "topic": "Family", "emoji": "👨‍👩‍👧",
+      "q": "My mother's sister is my...",
+      "visual": "<span>La hermana de mi madre</span>",
+      "options": ["uncle", "aunt", "cousin", "grandma"], "answer": 1,
+      "hint": "«Tía» en inglés.",
+      "explanation": "Your mother's sister is your aunt."
+    }
+  ]
+}
