@@ -72,9 +72,46 @@
     .view.active { display: block; }
     @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
     .pack-bar {
-      margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin-top: 12px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
       background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
       padding: 10px 14px; flex-wrap: wrap; box-shadow: 0 4px 12px rgba(15,23,42,0.03);
+    }
+    .section-tabs {
+      margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: 6px; box-shadow: 0 4px 12px rgba(15,23,42,0.03);
+    }
+    .section-tab {
+      flex: 1; min-width: 170px; border: 1.5px solid transparent; background: transparent; color: var(--muted);
+      font: inherit; font-weight: 800; font-size: 14px; padding: 10px 14px; border-radius: 13px; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px; transition: all 0.15s ease;
+    }
+    .section-tab:hover { background: #f8fafc; color: var(--ink); }
+    .section-tab.active {
+      background: linear-gradient(135deg, #4f46e5, #2563eb); color: #fff;
+      box-shadow: 0 4px 12px rgba(79,70,229,0.22);
+    }
+    .section-tab.ref-tab.active {
+      background: linear-gradient(135deg, #0d9488, #0284c7);
+      box-shadow: 0 4px 12px rgba(13,148,136,0.25);
+    }
+    .tab-count {
+      background: rgba(15,23,42,0.08); color: inherit; font-size: 12px; font-weight: 900;
+      padding: 2px 8px; border-radius: 999px;
+    }
+    .section-tab.active .tab-count { background: rgba(255,255,255,0.24); color: #fff; }
+    .hero.ref-mode {
+      background: linear-gradient(135deg, #0f766e 0%, #0d9488 55%, #0284c7 100%);
+    }
+    .ref-banner {
+      display: none; margin: 16px auto 0; max-width: 560px; background: #f0fdfa;
+      border: 2px solid #5eead4; color: #115e59; border-radius: 18px; padding: 14px 16px;
+      text-align: center; font-size: 14.5px; font-weight: 700;
+    }
+    .ref-banner.show { display: block; animation: fadeUp 0.25s ease; }
+    .ref-empty-box {
+      margin-top: 16px; background: var(--surface); border: 2px dashed #cbd5e1; border-radius: 22px;
+      padding: 28px 20px; text-align: center; color: var(--muted); font-weight: 700;
     }
     .pack-bar label { font-size: 13px; font-weight: 800; color: var(--muted); }
     .pack-select {
@@ -285,13 +322,22 @@
     <div id="load-error" class="error-banner" style="display:none;"></div>
 
     <main id="view-home" class="view active">
+      <div class="section-tabs" role="tablist" aria-label="Secciones de práctica">
+        <button class="section-tab active" id="tab-misiones" data-section="misiones" type="button" role="tab" aria-selected="true">
+          📚 Misiones y Exámenes
+        </button>
+        <button class="section-tab ref-tab" id="tab-reforzamientos" data-section="reforzamientos" type="button" role="tab" aria-selected="false">
+          🎯 REFORZAMIENTOS <span class="tab-count" id="reforzamientos-count">0</span>
+        </button>
+      </div>
+
       <div class="pack-bar">
-        <label for="pack-select">📅 Semana / Paquete:</label>
+        <label for="pack-select" id="pack-select-label">📅 Semana / Paquete:</label>
         <select id="pack-select" class="pack-select"></select>
         <span class="sync-badge" id="home-sync-badge">Guardado local</span>
       </div>
 
-      <section class="hero">
+      <section class="hero" id="home-hero">
         <div class="hero-copy">
           <h2 id="hero-greeting">¡Hola, explorador! Elige tu misión</h2>
           <p id="hero-desc">Cada misión tiene retos cortitos. No hay prisa: usa pistas cuando quieras, celebra cada acierto y tómate descansos para moverte.</p>
@@ -378,6 +424,12 @@
           <button class="icon-btn accent" id="btn-sum-retry" type="button" style="display:none;">🔁 Repasar fallidas</button>
           <button class="icon-btn" id="btn-sum-report" type="button">📊 Ver informe</button>
         </div>
+        <div class="ref-banner" id="sum-ref-banner">
+          <div id="sum-ref-text">🎯 ¡Se ha creado automáticamente tu práctica en <strong>REFORZAMIENTOS</strong> con nuevos ejemplos de tus áreas de mejora!</div>
+          <div style="margin-top:10px;">
+            <button class="primary-btn green" id="btn-sum-open-ref" type="button">🎯 Ir a REFORZAMIENTOS →</button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -442,7 +494,9 @@
     const STORAGE_KEY = 'misiones_4p_antigravity_v1';
 
     let manifest = { packs: [] };
+    let reinforcementBank = { items: [] };
     let currentPack = null;
+    let lastGeneratedRefPackId = null;
     let state = loadState();
     let activeQueue = [];
     let activeMode = 'subject';
@@ -453,13 +507,31 @@
     let breakTimerId = null, breakSecondsLeft = 30, breakRunning = false, currentBreakIdx = 0;
     let reportFilter = 'all';
 
-    function defaultState() { return { stars: 0, sound: true, answers: {}, activePackId: null }; }
+    function defaultState() {
+      return {
+        stars: 0,
+        sound: true,
+        answers: {},
+        activePackId: null,
+        activeSection: 'misiones',
+        firstMissed: {},
+        autoReinforcements: {}
+      };
+    }
     function loadState() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (raw) {
           const p = JSON.parse(raw);
-          return { stars: Number(p.stars) || 0, sound: p.sound !== false, answers: p.answers || {}, activePackId: p.activePackId || null };
+          return {
+            stars: Number(p.stars) || 0,
+            sound: p.sound !== false,
+            answers: p.answers || {},
+            activePackId: p.activePackId || null,
+            activeSection: p.activeSection === 'reforzamientos' ? 'reforzamientos' : 'misiones',
+            firstMissed: p.firstMissed || {},
+            autoReinforcements: p.autoReinforcements || {}
+          };
         }
       } catch (e) {}
       return defaultState();
@@ -572,6 +644,75 @@
     function getPackAnswers(q) { return state.answers[q.id] || null; }
     function getMissedQuestions() { return currentPack ? currentPack.questions.filter(q => state.answers[q.id] && !state.answers[q.id].correct) : []; }
 
+    function normalizeText(str) {
+      return String(str || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+    }
+    function isExamPack(pack) {
+      if (!pack) return false;
+      return Boolean(pack.isExam || /examen/i.test(pack.id || '') || /examen/i.test(pack.title || ''));
+    }
+    function getAllReinforcementMetas() {
+      const staticRefs = (manifest.packs || [])
+        .filter(p => p.section === 'reforzamientos')
+        .map(p => ({ ...p, isAuto: false }));
+      const autoRefs = Object.values(state.autoReinforcements || {})
+        .sort((a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || '')))
+        .map(p => ({ id: p.id, title: p.title, section: 'reforzamientos', isAuto: true, sourceExam: p.sourceExam }));
+      return [...autoRefs, ...staticRefs];
+    }
+    function getPacksForSection(section) {
+      if (section === 'reforzamientos') return getAllReinforcementMetas();
+      return (manifest.packs || []).filter(p => p.section !== 'reforzamientos');
+    }
+    function updateSectionTabsUI() {
+      const refMetas = getAllReinforcementMetas();
+      document.getElementById('reforzamientos-count').textContent = refMetas.length;
+      const isRef = state.activeSection === 'reforzamientos';
+      const tabM = document.getElementById('tab-misiones');
+      const tabR = document.getElementById('tab-reforzamientos');
+      tabM.classList.toggle('active', !isRef);
+      tabM.setAttribute('aria-selected', String(!isRef));
+      tabR.classList.toggle('active', isRef);
+      tabR.setAttribute('aria-selected', String(isRef));
+      document.getElementById('pack-select-label').textContent = isRef ? '🎯 Práctica de Reforzamiento:' : '📅 Semana / Paquete:';
+    }
+    function populatePackSelect(section, selectedId) {
+      const sel = document.getElementById('pack-select');
+      const packs = getPacksForSection(section);
+      sel.innerHTML = '';
+      if (packs.length === 0) {
+        const opt = document.createElement('option');
+        opt.value = '';
+        opt.textContent = section === 'reforzamientos'
+          ? 'Termina un examen para generar tu primer refuerzo'
+          : 'Sin paquetes disponibles';
+        sel.appendChild(opt);
+        sel.disabled = true;
+        return null;
+      }
+      sel.disabled = false;
+      packs.forEach(p => {
+        const opt = document.createElement('option');
+        opt.value = p.id; opt.textContent = p.title;
+        sel.appendChild(opt);
+      });
+      const targetId = (selectedId && packs.some(p => p.id === selectedId)) ? selectedId : packs[0].id;
+      sel.value = targetId;
+      return targetId;
+    }
+    async function setActiveSection(section, preferredPackId) {
+      state.activeSection = section === 'reforzamientos' ? 'reforzamientos' : 'misiones';
+      updateSectionTabsUI();
+      const targetId = populatePackSelect(state.activeSection, preferredPackId || state.activePackId);
+      saveState();
+      if (targetId) {
+        await loadPack(targetId);
+      } else {
+        currentPack = null;
+        renderHome();
+      }
+    }
+
     async function init() {
       document.getElementById('app-title').textContent = CFG.APP_TITLE;
       document.getElementById('hero-greeting').textContent = `¡Hola, ${CFG.STUDENT_NAME}! Elige tu misión`;
@@ -582,18 +723,11 @@
         const res = await fetch('data/manifest.json', { cache: 'no-store' });
         if (!res.ok) throw new Error('HTTP ' + res.status);
         manifest = await res.json();
-        const sel = document.getElementById('pack-select');
-        sel.innerHTML = '';
-        manifest.packs.forEach(p => {
-          const opt = document.createElement('option');
-          opt.value = p.id; opt.textContent = p.title;
-          sel.appendChild(opt);
-        });
-        const initialId = (state.activePackId && manifest.packs.some(p => p.id === state.activePackId))
-          ? state.activePackId
-          : manifest.packs[0].id;
-        sel.value = initialId;
-        await loadPack(initialId);
+        try {
+          const bankRes = await fetch('data/reforzamientos-bank.json', { cache: 'no-store' });
+          if (bankRes.ok) reinforcementBank = await bankRes.json();
+        } catch (e) {}
+        await setActiveSection(state.activeSection, state.activePackId);
       } catch (err) {
         const errEl = document.getElementById('load-error');
         errEl.style.display = 'block';
@@ -602,25 +736,58 @@
     }
 
     async function loadPack(packId) {
+      if (state.autoReinforcements && state.autoReinforcements[packId]) {
+        currentPack = state.autoReinforcements[packId];
+        state.activePackId = packId;
+        state.activeSection = 'reforzamientos';
+        updateSectionTabsUI();
+        populatePackSelect('reforzamientos', packId);
+        saveState();
+        renderHome();
+        return;
+      }
       const meta = manifest.packs.find(p => p.id === packId);
       if (!meta) return;
       const res = await fetch(meta.file, { cache: 'no-store' });
       currentPack = await res.json();
       state.activePackId = packId;
+      state.activeSection = meta.section === 'reforzamientos' ? 'reforzamientos' : 'misiones';
+      updateSectionTabsUI();
+      populatePackSelect(state.activeSection, packId);
       saveState();
       renderHome();
     }
 
     function renderHome() {
-      if (!currentPack) return;
       document.getElementById('top-stars').textContent = state.stars;
       document.getElementById('btn-sound').textContent = state.sound ? '🔊 Sonido' : '🔇 Silencio';
+      const isRef = state.activeSection === 'reforzamientos';
+      const heroEl = document.getElementById('home-hero');
+      heroEl.classList.toggle('ref-mode', isRef);
+      if (isRef) {
+        document.getElementById('hero-greeting').textContent = `🎯 REFORZAMIENTOS · ${CFG.STUDENT_NAME}`;
+        document.getElementById('hero-desc').textContent = 'Prácticas personalizadas con nuevos ejemplos y preguntas diferentes sobre las áreas de mejora de tus exámenes. Se crean automáticamente al terminar cada examen.';
+      } else {
+        document.getElementById('hero-greeting').textContent = `¡Hola, ${CFG.STUDENT_NAME}! Elige tu misión`;
+        document.getElementById('hero-desc').textContent = 'Cada misión tiene retos cortitos. No hay prisa: usa pistas cuando quieras, celebra cada acierto y tómate descansos para moverte.';
+      }
+
+      const grid = document.getElementById('subject-grid');
+      const badgesRow = document.getElementById('badges-row');
+      if (!currentPack) {
+        document.getElementById('home-done-count').textContent = 0;
+        document.getElementById('home-total-count').textContent = 0;
+        grid.innerHTML = '<div class="ref-empty-box" style="grid-column:1/-1;">🎯 Aún no hay prácticas en REFORZAMIENTOS. Cuando termines un examen, aquí aparecerán automáticamente tus áreas de mejora con nuevos ejemplos.</div>';
+        badgesRow.innerHTML = '';
+        document.getElementById('btn-review-missed-home').style.display = 'none';
+        return;
+      }
+
       const qsAll = currentPack.questions;
       const done = qsAll.filter(q => state.answers[q.id]).length;
       document.getElementById('home-done-count').textContent = done;
       document.getElementById('home-total-count').textContent = qsAll.length;
 
-      const grid = document.getElementById('subject-grid');
       grid.innerHTML = '';
       currentPack.subjects.forEach(s => {
         const qs = qsAll.filter(q => q.subject === s.id);
@@ -644,7 +811,6 @@
         grid.appendChild(card);
       });
 
-      const badgesRow = document.getElementById('badges-row');
       badgesRow.innerHTML = '';
       currentPack.subjects.forEach(s => {
         const qs = qsAll.filter(q => q.subject === s.id);
@@ -718,6 +884,10 @@
       });
 
       const ts = new Date().toISOString();
+      if (!state.answers[q.id] && !isCorrect && currentPack) {
+        if (!state.firstMissed[currentPack.id]) state.firstMissed[currentPack.id] = {};
+        state.firstMissed[currentPack.id][q.id] = true;
+      }
       state.answers[q.id] = { selected: selectedIdx, correct: isCorrect, ts };
 
       const fb = document.getElementById('feedback-box');
@@ -782,6 +952,106 @@
       }, 1000);
     }
 
+    function shuffleQuestionOptions(qObj) {
+      const paired = qObj.options.map((text, idx) => ({ text, isCorrect: idx === qObj.answer }));
+      for (let i = paired.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [paired[i], paired[j]] = [paired[j], paired[i]];
+      }
+      return {
+        ...qObj,
+        options: paired.map(p => p.text),
+        answer: paired.findIndex(p => p.isCorrect)
+      };
+    }
+
+    function maybeGenerateExamReinforcement(examPack) {
+      if (!isExamPack(examPack)) return null;
+      const allAnswered = examPack.questions.every(q => Boolean(state.answers[q.id]));
+      if (!allAnswered) return null;
+
+      const firstMissedMap = (state.firstMissed && state.firstMissed[examPack.id]) || {};
+      const weakQs = examPack.questions.filter(q => firstMissedMap[q.id] || (state.answers[q.id] && !state.answers[q.id].correct));
+      if (weakQs.length === 0) return null;
+
+      const bankItems = (reinforcementBank && Array.isArray(reinforcementBank.items)) ? reinforcementBank.items : [];
+      const usedBankIndices = new Set();
+      const refQuestions = [];
+
+      weakQs.forEach((mq, idx) => {
+        const normTopic = normalizeText(mq.topic);
+        let bankIdx = bankItems.findIndex((item, bi) => {
+          if (usedBankIndices.has(bi) || item.subject !== mq.subject) return false;
+          const itemTopics = (item.topics || []).map(normalizeText);
+          return itemTopics.some(t => t === normTopic || t.includes(normTopic) || normTopic.includes(t)) &&
+                 normalizeText(item.q) !== normalizeText(mq.q);
+        });
+
+        if (bankIdx === -1) {
+          bankIdx = bankItems.findIndex((item, bi) =>
+            !usedBankIndices.has(bi) &&
+            item.subject === mq.subject &&
+            normalizeText(item.q) !== normalizeText(mq.q)
+          );
+        }
+
+        if (bankIdx !== -1) {
+          usedBankIndices.add(bankIdx);
+          const tpl = bankItems[bankIdx];
+          refQuestions.push({
+            id: `auto_${examPack.id}_${idx + 1}`,
+            subject: mq.subject,
+            topic: mq.topic,
+            emoji: tpl.emoji || mq.emoji || '🎯',
+            lang: tpl.lang || mq.lang,
+            q: tpl.q,
+            visual: tpl.visual || '',
+            options: [...tpl.options],
+            answer: tpl.answer,
+            hint: tpl.hint,
+            explanation: tpl.explanation
+          });
+        } else {
+          const paraphrased = shuffleQuestionOptions({
+            id: `auto_${examPack.id}_${idx + 1}`,
+            subject: mq.subject,
+            topic: mq.topic,
+            emoji: mq.emoji || '🎯',
+            lang: mq.lang,
+            q: `Refuerzo (${mq.topic}): ${mq.q}`,
+            visual: mq.visual || '',
+            options: [...mq.options],
+            answer: mq.answer,
+            hint: mq.hint,
+            explanation: mq.explanation
+          });
+          refQuestions.push(paraphrased);
+        }
+      });
+
+      const usedSubjects = new Set(refQuestions.map(q => q.subject));
+      const cleanTitle = (examPack.title || examPack.id).replace(/📝\s*/g, '').trim();
+      const refPackId = `refuerzo-auto-${examPack.id}`;
+      const refPack = {
+        id: refPackId,
+        title: `🎯 Refuerzo · ${cleanTitle}`,
+        section: 'reforzamientos',
+        sourceExam: examPack.id,
+        createdAt: new Date().toISOString(),
+        subjects: examPack.subjects
+          .filter(s => usedSubjects.has(s.id))
+          .map(s => ({ ...s, desc: `Refuerzo personalizado de ${s.name} tras el examen.` })),
+        breaks: examPack.breaks || [{ emoji: '⭐', text: 'Haz 10 saltos de estrella tocando el cielo con las manos.' }],
+        questions: refQuestions
+      };
+
+      if (!state.autoReinforcements) state.autoReinforcements = {};
+      state.autoReinforcements[refPackId] = refPack;
+      saveState();
+      updateSectionTabsUI();
+      return refPack;
+    }
+
     function showSummary() {
       document.getElementById('sum-ok').textContent = sessionOk;
       document.getElementById('sum-fail').textContent = sessionFail;
@@ -791,6 +1061,19 @@
       document.getElementById('sum-title').textContent = perfect ? '¡Misión perfecta!' : '¡Misión completada!';
       document.getElementById('sum-subtitle').textContent = perfect ? 'Has acertado todos los retos.' : 'Puedes repasar solo las fallidas cuando quieras.';
       document.getElementById('btn-sum-retry').style.display = getMissedQuestions().length > 0 ? 'inline-flex' : 'none';
+
+      const refBanner = document.getElementById('sum-ref-banner');
+      lastGeneratedRefPackId = null;
+      const generatedRef = maybeGenerateExamReinforcement(currentPack);
+      if (generatedRef) {
+        lastGeneratedRefPackId = generatedRef.id;
+        document.getElementById('sum-ref-text').innerHTML =
+          `🎯 ¡Examen terminado! Se creó automáticamente <strong>${generatedRef.title}</strong> (${generatedRef.questions.length} retos nuevos) en la sección <strong>REFORZAMIENTOS</strong>.`;
+        refBanner.classList.add('show');
+      } else {
+        refBanner.classList.remove('show');
+      }
+
       showView('summary'); fireConfetti(perfect ? 80 : 45); playTone('good');
     }
 
@@ -852,6 +1135,12 @@
       document.body.removeChild(ta);
     }
 
+    document.getElementById('tab-misiones').addEventListener('click', () => setActiveSection('misiones'));
+    document.getElementById('tab-reforzamientos').addEventListener('click', () => setActiveSection('reforzamientos'));
+    document.getElementById('btn-sum-open-ref').addEventListener('click', async () => {
+      await setActiveSection('reforzamientos', lastGeneratedRefPackId);
+      showView('home');
+    });
     document.getElementById('pack-select').addEventListener('change', (e) => loadPack(e.target.value));
     document.getElementById('btn-home-brand').addEventListener('click', () => { stopBreakTimer(); renderHome(); showView('home'); });
     document.getElementById('btn-back-home').addEventListener('click', () => { renderHome(); showView('home'); });

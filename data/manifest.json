@@ -47,6 +47,14 @@
       "title": "Semana 2 · 📝 Examen semanal (15 por materia)",
       "file": "data/semana-02-examen.json",
       "description": "Examen completo de la Semana 2: 75 preguntas (15 por cada una de las 5 asignaturas)."
+    },
+    {
+      "id": "refuerzo-semana-01",
+      "title": "🎯 Refuerzo · Semana 1 (Áreas de mejora)",
+      "file": "data/refuerzo-semana-01.json",
+      "section": "reforzamientos",
+      "sourceExam": "semana-01-examen",
+      "description": "Práctica de refuerzo con nuevos ejemplos y preguntas parafraseadas sobre los puntos débiles de la Semana 1."
     }
   ]
 }
